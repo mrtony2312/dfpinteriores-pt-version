@@ -65,7 +65,7 @@ class StoreController extends Controller
             ->limit(8)
             ->get();
 
-        $bedOffers = $this->featuredCategoryProducts('camas', 4, true);
+        $bedOffers = $this->featuredCategoryProducts('camas', 4);
         $mattresses = $this->featuredCategoryProducts('colchoes', 4);
 
         $shopDefs = [
@@ -136,6 +136,7 @@ class StoreController extends Controller
         $query = Product::query()
             ->with('images')
             ->whereHas('images')
+            ->where('in_stock', true)
             ->where('price', '>', 0)
             ->where(fn ($products) => $products
                 ->whereIn('category_id', $ids)
@@ -178,6 +179,7 @@ class StoreController extends Controller
             'ajuda__politica-de-envios' => 'pages.ajuda-envios',
             'ajuda__politica-de-devolucoes' => 'pages.ajuda-devolucoes',
             'contactos' => 'pages.contactos',
+            'sobre' => 'pages.sobre',
         ][$key] ?? null;
 
         abort_unless($view && view()->exists($view), 404);
@@ -189,7 +191,7 @@ class StoreController extends Controller
     public function listing(string $key)
     {
         [$title, $h1] = match ($key) {
-            'descontos70' => ['Descontos até 70% | DFP Interiores', 'Descontos até 70%'],
+            'descontos70' => ['Seleção de móveis | DFP Interiores', 'Seleção de móveis'],
             'artigosExclusivosOnline' => ['Artigos Exclusivos Online | DFP Interiores', 'Artigos Exclusivos Online'],
             default => abort(404),
         };
@@ -945,7 +947,7 @@ HTML;
             'product' => $product,
             'price' => (float) $product->price,
             'priceBefore' => (float) ($product->price_before ?? 0),
-            'inStock' => (bool) $product->in_stock || data_get($product->source_payload, 'vende_apenas_stock', 'N') === 'N',
+            'inStock' => (bool) $product->in_stock,
         ]);
     }
 

@@ -49,14 +49,17 @@
             suportados pelo cliente</b>. Caso o artigo apresente defeito, não conformidade
             ou erro de expedição imputável à DFP Interiores, <b>todos os custos de devolução
             são suportados pela DFP Interiores</b>.</p>
+            <p><b>Não há taxa de reposição de stock.</b> O envio padrão em Portugal continental
+            é de 0,00 €, pelo que nenhum valor de «oferta de portes» é descontado no reembolso.
+            A morada de devolução é a sede: DFP Interiores, Unipessoal Lda, Rua José Francisco
+            Fragoso, n.º 45, 7080-035 Vendas Novas, Portugal.</p>
 
             <h2>4. Reembolso</h2>
             <p>Após receção do artigo devolvido e verificação do cumprimento das condições
             acima, a DFP Interiores reembolsa todos os pagamentos recebidos, incluindo os
             custos de entrega, no prazo máximo de <b>14 dias</b>. O reembolso é efetuado
             pelo mesmo meio de pagamento utilizado na compra, salvo acordo expresso em
-            contrário. Se o pagamento tiver sido feito por referência Multibanco, será
-            solicitado o IBAN do cliente para a transferência.</p>
+            contrário. O reembolso da transferência é feito para o IBAN indicado pelo cliente.</p>
 
             <h2>5. Garantia legal de conformidade</h2>
             <p>Todos os artigos beneficiam da <b>garantia legal de conformidade de 3 anos</b>

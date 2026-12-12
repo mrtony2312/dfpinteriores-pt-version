@@ -5,9 +5,6 @@
     $img = $imgs->first();
     $hover = $imgs->skip(1)->first() ?: $img;
     $preco = (float) $p->price;
-    $antes = (float) ($p->price_before ?? 0);
-    $temDesconto = $antes > $preco && $preco > 0;
-    $pct = $temDesconto ? (int) round((($antes - $preco) / $antes) * 100) : 0;
     $src = $img ? asset($img->path) : '/assets/images/no-photo.svg';
     $srcHover = $hover ? asset($hover->path) : $src;
 @endphp
@@ -35,16 +32,12 @@
                 </a>
             </li>
         </ul>
-        @if ($temDesconto || $badge)
+        @if ($badge === 'new' || $badge === 'best')
             <ul class="product-badge_list">
-                @if ($temDesconto)
-                    <li class="product-badge_item text-caption sale">-{{ $pct }}%</li>
-                @elseif ($badge === 'new')
+                @if ($badge === 'new')
                     <li class="product-badge_item text-caption new">Novo</li>
                 @elseif ($badge === 'best')
-                    <li class="product-badge_item text-caption best">
-                        <i class="icon icon-Thunder fs-12 tf-ani-flash"></i> Top
-                    </li>
+                    <li class="product-badge_item text-caption best">Top</li>
                 @endif
             </ul>
         @endif
@@ -69,9 +62,6 @@
             <span class="price-new h6 text-primary">
                 {{ $preco > 0 ? number_format($preco, 2, ',', ' ').'€' : 'Sob consulta' }}
             </span>
-            @if ($temDesconto)
-                <span class="price-old text-caption fw-medium">{{ number_format($antes, 2, ',', ' ') }}€</span>
-            @endif
         </div>
     </div>
 </div>

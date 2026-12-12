@@ -165,15 +165,13 @@ final class GoogleProductMapper
         $brand = $this->brand($product, $corr, $risk);
 
         $price = (float) $product->price;
-        $priceBefore = $product->price_before !== null ? (float) $product->price_before : null;
-        $hasSale = $priceBefore !== null && $priceBefore > $price;
 
         $images = $product->relationLoaded('images') ? $product->images : $product->images()->get();
         $imgUrls = $images->pluck('path')->filter()->map(fn ($path) => $this->assetUrl((string) $path))->values();
 
         $gtin = Gtin::normalize($product->ean);
         $mpn = $product->sku ? (string) $product->sku : null;
-        $identifierExists = $gtin !== null || ($mpn !== null && $brand !== '');
+        $identifierExists = $gtin !== null;
 
         $gc = $this->googleCategory($product);
         $color = $this->singleAttribute($product, ['COR', 'color', 'cor']);
@@ -188,8 +186,8 @@ final class GoogleProductMapper
             extraImages: $imgUrls->slice(1, 10)->values()->all(),
             availability: $this->availability($product),
             condition: 'new',
-            priceValue: $hasSale ? $priceBefore : $price,
-            salePriceValue: $hasSale ? $price : null,
+            priceValue: $price,
+            salePriceValue: null,
             currency: strtoupper((string) ($product->currency ?: MerchantPolicy::currency())),
             brand: $brand,
             gtin: $gtin,
@@ -259,7 +257,7 @@ final class GoogleProductMapper
         if (mb_strlen($txt) < 20) {
             $cat = TitleBuilder::clean((string) $product->category_name);
             $txt = trim(TitleBuilder::clean($product->name).($cat ? ' — '.$cat : ''), ' —');
-            $txt .= '. Disponível na '.MerchantPolicy::brandFallback().', com entrega em todo o Portugal.';
+            $txt .= '. Disponível na '.MerchantPolicy::brandFallback().', com entrega em Portugal continental.';
             $corrected = true;
         }
 

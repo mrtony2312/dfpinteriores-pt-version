@@ -13,7 +13,7 @@
 @php
     $price = (float) $price;
     $priceBefore = (float) $priceBefore;
-    $hasDiscount = $priceBefore > $price && $price > 0;
+    $hasDiscount = false;
     $discountPct = $hasDiscount ? (int) round((($priceBefore - $price) / $priceBefore) * 100) : 0;
     $fmt = fn (float $v) => number_format($v, 2, ',', ' ').'€';
     $firstImage = $gallery[0]['url'] ?? asset('assets/images/no-photo.svg');
@@ -112,19 +112,16 @@
 
                             <div class="tf-product-shipping cl-text-main">
                                 <a href="/ajuda/politica-de-envios" class="text-decoration-underline link">Envio</a>
-                                gratuito em todo o Portugal.
+                                gratuito em Portugal continental.
                             </div>
 
                             <div class="tf-product-progress-sale">
                                 <div class="title text-body-s fw-normal">
-                                    <span class="ic-wrap tf-ani-flash">
-                                        <i class="icon icon-Thunder" style="color:#F2721C;"></i>
-                                    </span>
                                     <p class="cl-text-main" id="dfpStockLabel">
                                         @if ($inStock)
-                                            Disponível para encomenda — entrega rápida.
+                                            Em stock no armazém de Vendas Novas. Entrega em Portugal continental: 1 a 3 dias úteis após confirmação do pagamento.
                                         @else
-                                            Sob consulta / por encomenda.
+                                            Sem stock no armazém. Este artigo não pode ser encomendado com o prazo de 1 a 3 dias.
                                         @endif
                                     </p>
                                 </div>
@@ -168,6 +165,7 @@
                                 </div>
                             @endif
 
+                            @if ($inStock)
                             <div class="tf-product-total-quantity">
                                 <div class="group-action">
                                     <div class="wg-quantity">
@@ -188,14 +186,17 @@
                                     Comprar agora
                                 </a>
                             </div>
+                            @else
+                            <p class="text-caption">Para saber se este artigo pode ser encomendado, escreva para <a href="mailto:contacto@dfpinteriores.com">contacto@dfpinteriores.com</a>.</p>
+                            @endif
                         </div>
 
                         <div class="tf-product-delivery">
                             <div class="product-delivery">
                                 <i class="icon icon-Truck cl-text-main"></i>
                                 <p class="text-caption">
-                                    Entrega estimada:
-                                    <span class="cl-text-main fw-medium">1 a 3 dias úteis</span>
+                                    Entrega estimada em Portugal continental:
+                                    <span class="cl-text-main fw-medium">{{ $inStock ? '1 a 3 dias úteis após o pagamento' : 'não disponível' }}</span>
                                 </p>
                             </div>
                             <span class="br-line type-vertical"></span>
@@ -203,7 +204,7 @@
                                 <i class="icon icon-Box2 cl-text-main"></i>
                                 <p class="text-caption">
                                     <span class="cl-text-main">Envio gratuito</span>
-                                    em todo o Portugal
+                                    em Portugal continental
                                 </p>
                             </div>
                         </div>
@@ -264,7 +265,7 @@
                                 <div id="faq-3" class="collapse" data-bs-parent="#prdDes">
                                     <div class="accordion-content d-grid gap-14">
                                         <p class="text-caption">
-                                            Pode devolver o artigo no prazo de {{ \App\Domain\Merchant\MerchantPolicy::returnDays() }} dias após a entrega, em estado novo e completo.
+                                            Pode devolver o artigo no prazo de {{ \App\Domain\Merchant\MerchantPolicy::returnDays() }} dias após a entrega, sem indicar motivo. Os custos diretos da devolução ficam a cargo do cliente. Não há taxa de reposição. Os artigos feitos à medida estão excluídos.
                                         </p>
                                         <ul class="list text-caption">
                                             <li><span class="br-dot"></span> Devoluções aceites no prazo legal.</li>
@@ -383,7 +384,7 @@
     <div class="infiniteSlide infiniteSlide-wrapper" data-clone="2" data-speed="100">
         <div class="infiniteSlide-item"><p class="text stroke-text_black h2 lh-xl-48">Envio gratuito</p></div>
         <div class="infiniteSlide-item"><span class="br-line bg-black"></span></div>
-        <div class="infiniteSlide-item"><p class="text h2 lh-xl-48">Entrega 1 a 3 dias</p></div>
+        <div class="infiniteSlide-item"><p class="text h2 lh-xl-48">Portugal continental, 1 a 3 dias úteis</p></div>
         <div class="infiniteSlide-item"><span class="br-line bg-black"></span></div>
         <div class="infiniteSlide-item"><p class="text stroke-text_black h2 lh-xl-48">Qualidade DFP</p></div>
         <div class="infiniteSlide-item"><span class="br-line bg-black"></span></div>
@@ -445,7 +446,7 @@
         before = Number(before) || 0;
         if (sale) sale.textContent = fmt(price);
         if (addPrice) addPrice.textContent = fmt(price);
-        const has = before > price && price > 0;
+        const has = false;
         if (old) {
             old.classList.toggle('d-none', !has);
             old.textContent = has ? fmt(before) : '';

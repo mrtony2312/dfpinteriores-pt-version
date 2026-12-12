@@ -142,7 +142,7 @@
                                 <label for="freeship" class="check-ship">
                                     <input type="radio" id="freeship" class="tf-check-rounded style-small" name="shipping_method" value="ENTREGA" @checked($shipMethod === 'ENTREGA')>
                                     <span class="text text-caption">
-                                        <span>Entrega ao domicílio — 1 a 3 dias úteis, todo o Portugal</span>
+                                        <span>Entrega ao domicílio — 1 a 3 dias úteis em Portugal continental, após confirmação do pagamento</span>
                                         <span class="price">0,00 €</span>
                                     </span>
                                 </label>
@@ -156,6 +156,7 @@
                                     </span>
                                 </label>
                             </fieldset>
+                            <p class="text-caption cl-text-4 mt-8">Açores e Madeira: a encomenda não é concluída neste checkout. O prazo e o custo são confirmados por e-mail, antes do pagamento, em contacto@dfpinteriores.com.</p>
                         </div>
 
                         <div class="box-ip-payment">

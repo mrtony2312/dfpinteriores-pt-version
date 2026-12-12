@@ -47,6 +47,7 @@ Route::get('/sitemap.xml', function () {
         '/',
         '/lojas',
         '/contactos',
+        '/sobre',
         '/apoioaocliente',
         '/descontos70',
         '/artigosExclusivosOnline',
@@ -159,6 +160,7 @@ Route::get('/ajuda/politica-de-cookies', [StoreController::class, 'page'])->defa
 Route::get('/ajuda/politica-de-envios', [StoreController::class, 'page'])->defaults('key', 'ajuda__politica-de-envios')->name('ajuda.envios');
 Route::get('/ajuda/politica-de-devolucoes', [StoreController::class, 'page'])->defaults('key', 'ajuda__politica-de-devolucoes')->name('ajuda.devolucoes');
 Route::get('/contactos', [StoreController::class, 'page'])->defaults('key', 'contactos')->name('contactos');
+Route::get('/sobre', [StoreController::class, 'page'])->defaults('key', 'sobre')->name('sobre');
 
 // Pages de mise en avant : listes de produits (GET = page, POST = JSON filtres du JS officiel)
 Route::match(['get', 'post'], '/descontos70', [StoreController::class, 'listing'])->defaults('key', 'descontos70')->name('descontos70');

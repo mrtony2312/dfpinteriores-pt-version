@@ -98,8 +98,8 @@
 <div class="flat-spacing">
     <div class="container">
         <div class="sect-heading center spacing-bottom-2 wow fadeInUpBlur">
-            <h3 class="s-title mb-24">Ofertas em camas</h3>
-            <p class="s-desc">Quatro modelos em promoção, prontos a entregar.</p>
+            <h3 class="s-title mb-24">Camas em stock</h3>
+            <p class="s-desc">Modelos disponíveis no armazém, com entrega em Portugal continental.</p>
             <a href="/camas" class="tf-btn-line text-caption mt-16">Ver todas as camas</a>
         </div>
         <div class="tf-grid-layout tf-col-2 gap-15">
@@ -128,54 +128,6 @@
     </div>
 </div>
 @endif
-
-{{-- Testimonials --}}
-<div class="flat-spacing">
-    <div class="container">
-        <div class="sect-heading center spacing-bottom-2 wow fadeInUpBlur">
-            <div class="tf-list gap-10 align-items-center mb-10 justify-content-center">
-                <div class="star-wrap fs-14 style-yellow">
-                    <i class="icon icon-Star"></i><i class="icon icon-Star"></i><i class="icon icon-Star"></i>
-                    <i class="icon icon-Star"></i><i class="icon icon-Star"></i>
-                </div>
-                <span class="text-bg-22 fw-medium text-caption lh-xl-28">Clientes satisfeitos em todo o país</span>
-            </div>
-            <h3 class="s-title mb-24">Opiniões dos clientes</h3>
-            <p class="s-desc">Qualidade, entrega rápida e apoio próximo.</p>
-        </div>
-        <div dir="ltr" class="swiper tf-swiper" data-preview="3" data-tablet="3" data-mobile-sm="2"
-             data-mobile="1" data-space="14" data-pagination="1" data-pagination-sm="2" data-pagination-md="3"
-             data-pagination-lg="3">
-            <div class="swiper-wrapper">
-                @foreach ([
-                    ['name' => 'Ana Sousa', 'text' => 'Sofá excelente, muito confortável. Entrega rápida e equipa simpática.'],
-                    ['name' => 'Miguel Costa', 'text' => 'Boa qualidade/preço. O processo de compra foi simples e transparente.'],
-                    ['name' => 'Rita Mendes', 'text' => 'Mobiliário impecável. Recomendo a DFP Interiores sem hesitação.'],
-                    ['name' => 'João Alves', 'text' => 'Comprei um pack de quarto e ficou perfeito. Apoio ao cliente top.'],
-                ] as $rev)
-                    <div class="swiper-slide">
-                        <div class="testimonial-v05 wow fadeInUpBlur">
-                            <div class="star-wrap style-yellow">
-                                <i class="icon icon-Star2 fs-14"></i><i class="icon icon-Star2 fs-14"></i>
-                                <i class="icon icon-Star2 fs-14"></i><i class="icon icon-Star2 fs-14"></i>
-                                <i class="icon icon-Star2 fs-14"></i>
-                            </div>
-                            <div class="tes-author">
-                                <a href="#" class="name cl-text-main fw-medium link-underline">{{ $rev['name'] }}</a>
-                                <div class="check-verified">
-                                    <img loading="lazy" width="16" height="16" src="/omniva/icon/png/verified.png" alt="">
-                                    <span class="text-caption fw-medium">Verificado</span>
-                                </div>
-                            </div>
-                            <p class="tes-text">"{{ $rev['text'] }}"</p>
-                        </div>
-                    </div>
-                @endforeach
-            </div>
-            <div class="sw-dot-default tf-sw-pagination wow fadeInUp"></div>
-        </div>
-    </div>
-</div>
 
 {{-- Box icons --}}
 <div class="flat-spacing-2 position-relative">

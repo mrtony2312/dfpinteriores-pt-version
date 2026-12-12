@@ -1,11 +1,11 @@
 @php
     $items = [
-        ['icon' => 'icon-Truck', 'html' => '<strong>Entrega gratuita</strong> em todo o Portugal'],
-        ['icon' => 'icon-Package', 'html' => 'Envio em <strong>1 a 3 dias úteis</strong>'],
-        ['icon' => 'icon-Location', 'html' => 'Portugal continental — <strong>portes grátis</strong>'],
+        ['icon' => 'icon-Truck', 'html' => '<strong>Portes grátis</strong> em Portugal continental'],
+        ['icon' => 'icon-Package', 'html' => 'Entrega em <strong>1 a 3 dias úteis</strong> após confirmação do pagamento'],
+        ['icon' => 'icon-Location', 'html' => 'Açores e Madeira — <strong>prazo confirmado por e-mail</strong> antes do pagamento'],
     ];
 @endphp
-<div class="dfp-shipping-marquee" role="region" aria-label="Entrega gratuita em todo o Portugal">
+<div class="dfp-shipping-marquee" role="region" aria-label="Portes grátis em Portugal continental">
     <div class="dfp-shipping-marquee__track">
         @foreach ([false, true] as $clone)
             <div class="dfp-shipping-marquee__group" @if ($clone) aria-hidden="true" @endif>

@@ -29,7 +29,7 @@ class HomeFeaturedProductsTest extends TestCase
         $html = $this->get('/')->assertOk()->getContent();
 
         $banner = strpos($html, 'dfp-promo-banner--wide');
-        $bedsHeading = strpos($html, 'Ofertas em camas');
+        $bedsHeading = strpos($html, 'Camas em stock');
         $mattressHeading = strpos($html, 'id="colchoes-home"');
 
         $this->assertNotFalse($banner);

@@ -25,22 +25,22 @@
             <div class="item">
                 <svg class="sprite-icon"><use href="/img/footer_icons.svg#entrega"></use></svg>
                 <div class="text">
-                    <h4>Entrega Rápida</h4>
-                    <p>Em todo o país.</p>
+                    <h4>Entrega em Portugal continental</h4>
+                    <p>1 a 3 dias úteis após confirmação do pagamento, para artigos em stock.</p>
                 </div>
             </div>
             <div class="item">
                 <svg class="sprite-icon"><use href="/img/footer_icons.svg#satisfacao"></use></svg>
                 <div class="text">
-                    <h4>Satisfação garantida</h4>
-                    <p>Feedback dos nossos clientes.</p>
+                    <h4>Armazém em Vendas Novas</h4>
+                    <p><a href="/sobre">Como vendemos e de onde enviamos</a></p>
                 </div>
             </div>
             <div class="item">
                 <svg class="sprite-icon"><use href="/img/footer_icons.svg#qualidade"></use></svg>
                 <div class="text">
-                    <h4>Pagamento Seguro</h4>
-                    <p>Vários métodos disponíveis.</p>
+                    <h4>Pagamento</h4>
+                    <p>Transferência bancária.</p>
                 </div>
             </div>
         </div>
@@ -53,6 +53,7 @@
                 <ul>
                     <li><a href="/lojas">As nossas lojas</a></li>
                     <li><a href="/contactos">Contactos</a></li>
+                    <li><a href="/sobre">Sobre a loja</a></li>
                     <li><a href="/ajuda/termos-e-condicoes">Termos e Condições</a></li>
                     <li><a href="/ajuda/politica-privacidade">Política de Privacidade</a></li>
                     <li><a href="/ajuda/politica-de-cookies">Política de Cookies</a></li>
@@ -80,17 +81,8 @@
             </div>
 
             <div class="link-group">
-                <h3>Métodos de Pagamento</h3>
-                <div class="payment-methods">
-                    <img src="/img/payments/visa.svg" alt="Visa">
-                    <img src="/img/payments/paypal.svg" alt="PayPal">
-                    <img src="/img/payments/mastercard.svg" alt="Mastercard">
-                    <img src="/img/payments/amex.svg" alt="American Express">
-                    <img src="/img/mbway.png" alt="MB Way">
-                    <img src="/img/mb.png" alt="Multibanco">
-                    <img src="/img/payments/klarna.svg" alt="Klarna">
-                    <img src="/img/payments/revolut.svg" alt="Revolut Pay">
-                </div>
+                <h3>Método de pagamento</h3>
+                <p>Transferência bancária para a conta de DFP Interiores, Unipessoal Lda. Os dados da conta são mostrados depois de validar a encomenda.</p>
             </div>
         </div>
     </div>
@@ -99,9 +91,7 @@
         <div class="container">
             <div>
                 <p>
-                    Preços válidos salvo erro de publicação e limitados ao stock existente.
-                    <br>
-                    Os preços riscados são os Preços de Venda recomendados pelos fabricantes. Válido apenas na loja Online.
+                    Preços em euros, com IVA incluído, válidos salvo erro de publicação e limitados ao stock existente no armazém.
                     <br>
                     Copyright {{ date('Y') }} - DFP Interiores todos os direitos reservados.
                 </p>

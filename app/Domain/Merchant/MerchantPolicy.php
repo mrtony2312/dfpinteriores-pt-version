@@ -8,12 +8,26 @@ final class MerchantPolicy
 {
     public static function deliveryCopy(): string
     {
-        return 'Entrega em 1 a 3 dias úteis (preparação: 1 dia útil). Envio gratuito para todo o Portugal.';
+        return 'Entrega em Portugal continental em 1 a 3 dias úteis após confirmação do pagamento (preparação: 1 dia útil), para artigos em stock no armazém de Vendas Novas. Envio gratuito. Açores e Madeira: prazo confirmado por e-mail antes do pagamento.';
     }
 
     public static function shippingLabel(): string
     {
-        return 'Envio gratuito para todo o Portugal';
+        return 'Envio gratuito em Portugal continental';
+    }
+
+    /**
+     * Distritos de Portugal continental (ISO 3166-2). Açores (PT-20) e Madeira (PT-30)
+     * ficam de fora: o checkout não conclui essas encomendas com o prazo de 1 a 3 dias.
+     *
+     * @return list<string>
+     */
+    public static function shippingRegions(): array
+    {
+        return [
+            'PT-01', 'PT-02', 'PT-03', 'PT-04', 'PT-05', 'PT-06', 'PT-07', 'PT-08', 'PT-09',
+            'PT-10', 'PT-11', 'PT-12', 'PT-13', 'PT-14', 'PT-15', 'PT-16', 'PT-17', 'PT-18',
+        ];
     }
 
     public static function returnDays(): int
@@ -139,6 +153,7 @@ final class MerchantPolicy
             'shippingDestination' => [
                 '@type' => 'DefinedRegion',
                 'addressCountry' => self::targetCountry(),
+                'addressRegion' => 'Portugal continental',
             ],
             'deliveryTime' => [
                 '@type' => 'ShippingDeliveryTime',

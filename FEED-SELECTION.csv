@@ -75,7 +75,7 @@ id,titre,prix,statut,motif_exclusion,niveau_risque,corrections_appliquees,rang_t
 329,"MD Wave  200x160 Ramses 12-16-18 - FIM DE LINHA",645.00,EXCLU,"aucune image ; image placeholder",OK,,
 330,"MD Cross  190x140 Royal Grey - FIM DE LINHA",374.25,EXCLU,"aucune image ; image placeholder",OK,,
 331,"MD FINE 200X160 KENIA KHAKI",779.00,EXCLU,"aucune image ; image placeholder",OK,,
-332,"BELL 18 Cadeira",159.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",676
+332,"BELL 18 Cadeira",159.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",677
 345,"BASE TAPI ELEVATÓRIA 220X200 AVANTIS COR 05",611.00,EXCLU,"aucune image ; hors stock ; image placeholder",OK,,
 347,"BASIC Colchão Super Espuma",149.00,INCLUS,,MÉDIO,"description nettoyée",962
 355,"PIKOLIN NORDICO 220X220 MK 19775 / MK 19741 / cama de 110 a 140cm  OFERTA",0.00,EXCLU,"prix nul / absent ; aucune image ; image placeholder",OK,,
@@ -86,7 +86,7 @@ id,titre,prix,statut,motif_exclusion,niveau_risque,corrections_appliquees,rang_t
 395,"MESAS CABECEIRA REJA CINZA (2 UN)",199.00,EXCLU,"aucune image ; hors stock ; image placeholder",OK,,
 415,"COMODA ALTEA JR (TAORMINA ASH)",127.00,EXCLU,"hors stock",OK,,
 424,"SOTO - ESTANTE P/ LIVROS (WHITE/PUCCINI OAK)",108.00,EXCLU,"aucune image ; hors stock ; image placeholder",OK,,
-425,"ANTHONY JR Mesa de Centro",139.00,INCLUS,,MÉDIO,"marque corrigée",686
+425,"ANTHONY JR Mesa de Centro",139.00,INCLUS,,MÉDIO,"marque corrigée",687
 426,"ANTHONY JR Aparador",569.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",801
 427,"ANTHONY Base TV",259.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",766
 428,"ANTHONY JR Vitrine",729.00,EXCLU,"hors stock",OK,,
@@ -124,9 +124,9 @@ id,titre,prix,statut,motif_exclusion,niveau_risque,corrections_appliquees,rang_t
 514,"CHELSEA Estante",139.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",967
 515,"CHELSEA Cómoda",149.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",963
 516,"JOYA Consola",129.00,EXCLU,"éligible non inclus (au-delà de la cible)",MÉDIO,"description nettoyée, marque corrigée",
-519,"BRAMS FR Mesa de Jantar",189.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",671
+519,"BRAMS FR Mesa de Jantar",189.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",672
 520,"BALI Cómoda",120.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",867
-524,"MADIS LK Mesa de Centro",219.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",667
+524,"MADIS LK Mesa de Centro",219.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",668
 525,"MADIS Vitrine",409.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",364
 529,"Cali PK - mesa JANTAR",575.00,EXCLU,"hors stock",OK,,
 533,"COMODA 4 GAVETAS VEGAS",299.00,EXCLU,"aucune image ; hors stock ; image placeholder",OK,,
@@ -141,7 +141,7 @@ id,titre,prix,statut,motif_exclusion,niveau_risque,corrections_appliquees,rang_t
 544,"QUARTO COMPLETO GRAPHIC",255.00,EXCLU,"aucune image ; image placeholder",OK,,
 546,"SOMMIER MÁLAGA QUEENS TAUPE 200x160 ON LINE",299.00,EXCLU,"aucune image ; hors stock ; image placeholder",OK,,
 547,"WAYNE Base TV",139.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",509
-548,"WAYNE Mesa de Centro",145.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",684
+548,"WAYNE Mesa de Centro",145.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",685
 549,"WAYNE Aparador",199.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",616
 550,"SOMMIER ARÃO  QUEENS BLACK 190X140 ON LINE",229.00,EXCLU,"aucune image ; hors stock ; image placeholder",OK,,
 551,"WAYNE Mesa de Jantar",129.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",639
@@ -150,7 +150,7 @@ id,titre,prix,statut,motif_exclusion,niveau_risque,corrections_appliquees,rang_t
 555,"SOMMIER MÁLAGA  QUEENS ASH 200X160 ON LINE",274.00,EXCLU,"aucune image ; hors stock ; image placeholder",OK,,
 557,"SHEFFIELD Aparador",289.00,EXCLU,"hors stock",OK,,
 558,"SHEFFIELD Base TV",175.00,EXCLU,"hors stock",OK,,
-560,"SHEFFIELD Vitrine",259.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",661
+560,"SHEFFIELD Vitrine",259.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",662
 561,"SHEFFIELD Mesa de Jantar",179.00,EXCLU,"hors stock",OK,,
 562,"DIAMOND Mesa de Centro",209.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",820
 563,"DIAMOND Aparador Alto",299.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",481
@@ -165,7 +165,7 @@ id,titre,prix,statut,motif_exclusion,niveau_risque,corrections_appliquees,rang_t
 621,"ROMMY KI Cama Casal",249.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",604
 623,"ROOMY KI Cómoda",129.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",969
 624,"ROOMY Camiseiro",139.00,EXCLU,"éligible non inclus (au-delà de la cible)",MÉDIO,"description nettoyée, marque corrigée",
-626,"ROOMY Mesa de Jantar",142.50,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",685
+626,"ROOMY Mesa de Jantar",142.50,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",686
 634,"LAVITA Camiseiro",139.00,EXCLU,"éligible non inclus (au-delà de la cible)",MÉDIO,"description nettoyée, marque corrigée",
 639,"MD KENIA PRODUÇÃO 190 X 90,CABECEIRA AVANTIS - COR: 26,BASE AVANTIS - COR: 26",269.00,EXCLU,"aucune image ; hors stock ; image placeholder",OK,,
 640,"SPIRIT Mesa de Centro",389.00,INCLUS,,MÉDIO,"marque corrigée",259
@@ -183,7 +183,7 @@ id,titre,prix,statut,motif_exclusion,niveau_risque,corrections_appliquees,rang_t
 671,"BAXTER Aparador",649.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",574
 680,"AVEIRO Roupeiro",659.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",746
 683,"TIAGO - ESPELHO SE 19SA1711",179.00,EXCLU,"hors stock",OK,,
-687,"GIANT JR Mesa de Jantar",349.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",653
+687,"GIANT JR Mesa de Jantar",349.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",654
 690,"MD KENIA PRODUÇÃO ATÉ 200X200 PET PROOF",349.00,EXCLU,"aucune image ; hors stock ; image placeholder",OK,,
 692,"MESA FIXA 110X70 BEST  BRANCO/ORLA CINZA",199.00,EXCLU,"aucune image ; image placeholder",OK,,
 698,"BAXTER Consola",399.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",550
@@ -201,7 +201,7 @@ id,titre,prix,statut,motif_exclusion,niveau_risque,corrections_appliquees,rang_t
 738,"DIVA HT Toucador",319.00,EXCLU,"hors stock",OK,,
 739,"ATHENS MT Mesa de Centro",159.00,EXCLU,"hors stock",OK,,
 740,"ATHENS HT Base TV",429.00,EXCLU,"hors stock",OK,,
-742,"HEKTOR Cómoda",399.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",699
+742,"HEKTOR Cómoda",399.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",700
 749,"ASTON HT Móvel Alto",509.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",579
 750,"ASTON Aparador Alto",459.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",582
 751,"ASTON HT Mesa de Centro",289.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",812
@@ -301,7 +301,7 @@ id,titre,prix,statut,motif_exclusion,niveau_risque,corrections_appliquees,rang_t
 998,"DAYANA Secretária",409.00,INCLUS,,MÉDIO,"marque corrigée",116
 1000,"DAYANA Mesa de Centro",289.00,INCLUS,,MÉDIO,"marque corrigée",279
 1001,"HARMONY Vitrine",289.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",373
-1002,"SPIRIT Cadeira",169.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",674
+1002,"SPIRIT Cadeira",169.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",675
 1003,"EVORA HT - ROUPEIRO 5 PORTAS C/ 3 ESPELHOS WHITE + DAB LEFKAS",979.00,EXCLU,"aucune image ; image placeholder",OK,,
 1007,"Banqueta Cama Cinza Claro 22050023",199.00,INCLUS,,MÉDIO,"titre normalisé (casse), description nettoyée, marque corrigée",736
 1015,"EVORA HT - ROUPEIRO 4 PORTAS WHITE+ DAB LEFKAS (BRANCO)",799.00,EXCLU,"aucune image ; hors stock ; image placeholder",OK,,
@@ -326,7 +326,7 @@ id,titre,prix,statut,motif_exclusion,niveau_risque,corrections_appliquees,rang_t
 1095,"SOHO 151313 Base TV",139.00,EXCLU,"hors stock",OK,,
 1102,"ETHNA COMODA 5 GAVETAS",189.00,EXCLU,"aucune image ; hors stock ; image placeholder",OK,,
 1104,"HS60501 Cadeirão Relax",690.00,INCLUS,,MÉDIO,"marque corrigée",573
-1105,"HS 60479 Cadeirão Relax",324.00,INCLUS,,MÉDIO,"marque corrigée",655
+1105,"HS 60479 Cadeirão Relax",324.00,INCLUS,,MÉDIO,"marque corrigée",656
 1106,"MESA DE CENTRO ODIN 10330160",139.00,EXCLU,"aucune image ; image placeholder",OK,,
 1107,"SIRA Mesa de Centro",229.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",709
 1108,"Comoda 3 Cajones Sira - 21530108",319.00,INCLUS,,MÉDIO,"titre normalisé (casse), description nettoyée, marque corrigée",703
@@ -350,7 +350,7 @@ id,titre,prix,statut,motif_exclusion,niveau_risque,corrections_appliquees,rang_t
 1222,"BASE CABINET OCHNA 433 691",269.00,EXCLU,"aucune image ; hors stock ; image placeholder",OK,,
 1223,"COMODA OCHNA 447628",279.00,EXCLU,"aucune image ; image placeholder",OK,,
 1224,"ARMARIO 3P OCHNA 485 522",899.00,EXCLU,"aucune image ; hors stock ; image placeholder",OK,,
-1228,"FRANKLYN Mesa de Entrada",139.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",687
+1228,"FRANKLYN Mesa de Entrada",139.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",688
 1229,"Set 2 Mesas Consola - 20880096",105.00,INCLUS,,MÉDIO,"titre normalisé (casse), description nettoyée, marque corrigée",739
 1236,"CAMISEIRO C/ 4 GAVETAS LUNA - 22100015",205.00,EXCLU,"aucune image ; image placeholder",OK,,
 1240,"ALDER Consola",169.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",717
@@ -363,7 +363,7 @@ id,titre,prix,statut,motif_exclusion,niveau_risque,corrections_appliquees,rang_t
 1255,"PIEDRA KI Roupeiro",979.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",798
 1258,"MERLIN KI Roupeiro",759.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",445
 1260,"MERLIN Camiseiro",159.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",856
-1262,"MERLIN KI Cómoda",149.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",680
+1262,"MERLIN KI Cómoda",149.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",681
 1263,"MERLIN KI Mesa de Jantar",199.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",495
 1264,"MERLIN Aparador",199.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",618
 1265,"MERLIN Base TV",169.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",825
@@ -404,23 +404,23 @@ id,titre,prix,statut,motif_exclusion,niveau_risque,corrections_appliquees,rang_t
 1363,"MD 23 V.2023 CABECEIRA ATÉ 150 A X 140 C",342.00,EXCLU,"aucune image ; hors stock ; image placeholder",OK,,
 1364,"MD 23 V.2023 CABECEIRA ATÉ 150 A X 90 C",303.00,EXCLU,"aucune image ; hors stock ; image placeholder",OK,,
 1365,"MD 23 V.2023 PRODUÇÃO ATÉ 190X90",569.00,EXCLU,"aucune image ; hors stock ; image placeholder",OK,,
-1383,"MAYRA Aparador",309.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",656
+1383,"MAYRA Aparador",309.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",657
 1384,"MAYRA KI Mesa de Jantar",309.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",595
 1385,"MAYRA Base TV",259.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",815
 1387,"MAYRA KI Cómoda",249.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",488
 1388,"PIEDRA KI Mesa de Jantar",309.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",596
 1389,"PIEDRA Aparador",289.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",764
 1390,"PIEDRA KI Base TV",189.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",822
-1392,"PIEDRA KI Cómoda",239.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",665
+1392,"PIEDRA KI Cómoda",239.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",666
 1393,"PIEDRA Cadeira",159.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",629
-1394,"MAYRA Cadeira",139.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",688
+1394,"MAYRA Cadeira",139.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",689
 1395,"MERLIN BEDROOM DRESSER fim linha",181.30,EXCLU,"aucune image ; image placeholder",OK,,
 1398,"MAYRA Camiseiro",209.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",772
 1400,"DELFINA KI Sofá 3 Lugares",669.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",449
 1402,"PASTEL KI CAMISEIRO ALTO***** fim linha",129.00,EXCLU,"aucune image ; image placeholder",OK,,
 1403,"PIEDRA Camiseiro",229.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",710
 1410,"SLM 23099 Sofá Cama",799.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",646
-1414,"ASOLA Base TV",269.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",659
+1414,"ASOLA Base TV",269.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",660
 1415,"ASOLA Mesa de Jantar",299.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",810
 1420,"MIA Cómoda",399.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",551
 1428,"MESA SAE-180 BEGE EXT. 180-240CM",199.00,EXCLU,"aucune image ; hors stock ; image placeholder",OK,,
@@ -479,7 +479,7 @@ id,titre,prix,statut,motif_exclusion,niveau_risque,corrections_appliquees,rang_t
 1931,"REGATTA DT Mesa de Jantar",259.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",946
 1933,"ROYCE Mesa de Jantar",199.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",919
 1934,"SANDER DT Mesa de Jantar",169.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",787
-1937,"VIDEL DT Mesa de Jantar",119.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",690
+1937,"VIDEL DT Mesa de Jantar",119.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",691
 1938,"VIDEL Pack 5 Cadeiras",179.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",783
 1940,"NIRVANA Beliche Funny",199.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",952
 1950,"DINAMARCA DS - CONJUNTO DE MESA REDONDA + 4 CADEIRAS PRETO",128.00,EXCLU,"aucune image ; image placeholder",OK,,
@@ -501,7 +501,7 @@ id,titre,prix,statut,motif_exclusion,niveau_risque,corrections_appliquees,rang_t
 2044,"KARITZ NEW RR Sofá Chaise Longue",1814.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",9
 2045,"JADE sofá",359.00,INCLUS,,MÉDIO,"marque corrigée",261
 2046,"JAVA Sofá Chaise Longue",1259.00,INCLUS,,MÉDIO,"marque corrigée",18
-2064,"ZEGNA Roupeiro",399.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",700
+2064,"ZEGNA Roupeiro",399.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",701
 2068,"ZEGNA 220 AI - ROUPEIRO C/ 2 PORTAS - WHITE",529.00,EXCLU,"aucune image ; hors stock ; image placeholder",OK,,
 2069,"ZEGNA 220 AI - ROUPEIRO C/ 2 PORTAS - OAK",529.00,EXCLU,"aucune image ; hors stock ; image placeholder",OK,,
 2070,"ZEGNA 255 AI - ROUPEIRO C/ 2 PORTAS - OAK",609.00,EXCLU,"aucune image ; hors stock ; image placeholder",OK,,
@@ -582,7 +582,7 @@ id,titre,prix,statut,motif_exclusion,niveau_risque,corrections_appliquees,rang_t
 2727,"CASTEL Base TV",379.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",465
 2728,"CASTEL Biblioteca 1 Porta",369.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",469
 2729,"CASTEL Estante 2 Portas",359.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",740
-2730,"CASTEL Vitrine",609.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",696
+2730,"CASTEL Vitrine",609.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",697
 2732,"PULP Mesa de Jantar",609.00,INCLUS,,MÉDIO,"marque corrigée",454
 2733,"PULP Mesa de Jantar",559.00,INCLUS,,MÉDIO,"marque corrigée",75
 2734,"PULP Mesa de Centro",379.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",839
@@ -656,7 +656,7 @@ id,titre,prix,statut,motif_exclusion,niveau_risque,corrections_appliquees,rang_t
 3522,"MONA KL - CAMISEIRO FIM LINHA",155.00,EXCLU,"aucune image ; image placeholder",OK,,
 3523,"MONA KL - CÓMODA FIM LINHA",185.00,EXCLU,"aucune image ; image placeholder",OK,,
 3524,"MELINA Cadeira",169.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",788
-3525,"MELINA Base TV",339.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",654
+3525,"MELINA Base TV",339.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",655
 3526,"MELINA Sofá 3 Lugares",879.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",742
 3527,"MELINA Cómoda",379.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",804
 3530,"MELINA Cabeceira",199.00,EXCLU,"hors stock",OK,,
@@ -738,12 +738,12 @@ id,titre,prix,statut,motif_exclusion,niveau_risque,corrections_appliquees,rang_t
 3773,"SMART HT Secretária",159.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",630
 3775,"COLMED Colchão Executive Coolgraph",626.40,INCLUS,,MÉDIO,"description nettoyée",60
 3777,"COLMED Colchão Biomedical",808.00,INCLUS,,MÉDIO,"description nettoyée",41
-3778,"CORNER HT Secretária",179.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",673
+3778,"CORNER HT Secretária",179.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",674
 3780,"COLMED Colchão Spiral",534.40,INCLUS,,MÉDIO,"description nettoyée",82
 3781,"COLMED Colchão Viscosense",530.40,EXCLU,"hors stock",OK,,
 3782,"COLMED Colchão Miracle",599.00,INCLUS,,MÉDIO,"description nettoyée",64
 3783,"TEO Secretária",299.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",530
-3784,"MATI Secretária",152.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",679
+3784,"MATI Secretária",152.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",680
 3785,"ECOSLEEP Colchão Dual Nature",308.00,INCLUS,,MÉDIO,"description nettoyée",159
 3786,"ECOSLEEP Colchão Dual Pocket",263.00,INCLUS,,MÉDIO,"description nettoyée",180
 3790,"XS1421 Mesa de Jantar",399.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",652
@@ -782,7 +782,7 @@ id,titre,prix,statut,motif_exclusion,niveau_risque,corrections_appliquees,rang_t
 3835,"CLYDE Cama Casal",235.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",293
 3838,"IMPRESSIO JR Cama",345.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",368
 3842,"HARMONY Super Pack Cama",708.75,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",53
-3843,"MR KING Cama C/ Estrado",249.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",663
+3843,"MR KING Cama C/ Estrado",249.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",664
 3844,"COLMED Colchão Airflow",755.20,INCLUS,,MÉDIO,"description nettoyée",49
 3845,"COLMED Colchão Biolife",953.60,INCLUS,,MÉDIO,"description nettoyée",32
 3847,"COLMED Colchão Posturepedic",564.00,INCLUS,,MÉDIO,"description nettoyée",74
@@ -795,7 +795,7 @@ id,titre,prix,statut,motif_exclusion,niveau_risque,corrections_appliquees,rang_t
 3854,"TEMPUR Almofada Original SmartCool",131.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",209
 3856,"KI 3 Cama",555.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",76
 3860,"MOONLIGHT Super Pack Cama",995.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",27
-3861,"MR DREAMS BED Cama",255.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",662
+3861,"MR DREAMS BED Cama",255.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",663
 3862,"WOOL COMFORT Super Pack Cama",1105.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",24
 3864,"MD MIDLLE Cama",345.00,INCLUS,,MÉDIO,"description nettoyée",3
 3866,"MR WOOD Cama",349.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",264
@@ -925,7 +925,7 @@ id,titre,prix,statut,motif_exclusion,niveau_risque,corrections_appliquees,rang_t
 4004,"SALAMANCA GPM - SOFA CANTO C/ CHAISE LONGUE C/ BAU, 4 EXTENSIVEIS E ARRUMAÇÃO NOS BRAÇOS (290CM X 400CM)",3909.00,EXCLU,"aucune image ; hors stock ; image placeholder",OK,,
 4005,"SALAMANCA GPM - SOFA CANTO C/ CHAISE LONGUE EXTENSIVEL, 4 ASSENTOS E ARRUMAÇÃO NOS BRAÇOS (250CM X 340CM)",4079.00,EXCLU,"aucune image ; hors stock ; image placeholder",OK,,
 4006,"SALAMANCA GPM - SOFA CANTO C/ CHAISE LONGUE EXTENSIVEL, 4 ASSENTOS E ARRUMAÇÃO NOS BRAÇOS (270CM X 370CM)",4079.00,EXCLU,"aucune image ; hors stock ; image placeholder",OK,,
-4007,"GALAXY HT Mesa de Cabeceira",115.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",693
+4007,"GALAXY HT Mesa de Cabeceira",115.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",694
 4012,"WATSON Camiseiro",139.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",343
 4019,"ARCA Cómoda",239.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",291
 4020,"DAST LK Cómoda",369.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",367
@@ -941,7 +941,7 @@ id,titre,prix,statut,motif_exclusion,niveau_risque,corrections_appliquees,rang_t
 4036,"MYKONOS Espreguiçadeira",189.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",421
 4037,"JR097 Sapateira c/ Espelho",159.00,EXCLU,"hors stock",OK,,
 4047,"PASTEL Cadeira",159.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",311
-4048,"TUNA Cadeira",119.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",691
+4048,"TUNA Cadeira",119.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",692
 4052,"NANO Roupeiro",139.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",317
 4056,"NORDI Roupeiro",519.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",360
 4057,"DINAMARCA Conjunto de Mesa e Cadeiras",125.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",392
@@ -1066,7 +1066,7 @@ id,titre,prix,statut,motif_exclusion,niveau_risque,corrections_appliquees,rang_t
 4240,"LEVEL K - MESA DE CABECEIRA 1 GAVETA",179.00,EXCLU,"aucune image ; hors stock ; image placeholder",OK,,
 4241,"LEVEL K - MÓVEL TV 153 2 PORTAS",319.00,EXCLU,"aucune image ; hors stock ; image placeholder",OK,,
 4242,"LEVEL K - MÓVEL TV 181 2 PORTAS",349.00,EXCLU,"aucune image ; hors stock ; image placeholder",OK,,
-4243,"LUMI Base TV",549.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",697
+4243,"LUMI Base TV",549.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",698
 4244,"MUTI LK - APARADOR 147 2 PORTAS 3 GAVETAS - CASHMERE",629.00,EXCLU,"aucune image ; hors stock ; image placeholder",OK,,
 4245,"MUTI LK - APARADOR 147 2 PORTAS 3 GAVETAS - PRETO",629.00,EXCLU,"aucune image ; hors stock ; image placeholder",OK,,
 4246,"MUTI LK - APARADOR 177 2 PORTAS 3 GAVETAS - CASHMERE",699.00,EXCLU,"aucune image ; hors stock ; image placeholder",OK,,
@@ -1129,7 +1129,7 @@ id,titre,prix,statut,motif_exclusion,niveau_risque,corrections_appliquees,rang_t
 4336,"ORO Base TV",129.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",320
 4588,"ZANTE JR JR Mesa de Centro",169.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",309
 4589,"CEELIAS Mesa de Centro",249.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",288
-4590,"NORDI Mesa de Centro",249.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",664
+4590,"NORDI Mesa de Centro",249.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",665
 4591,"CRETA Aparador",309.00,EXCLU,"hors stock",OK,,
 4594,"MICHIGAN Cama Solteiro",159.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",312
 4596,"MICHIGAN Cama Casal",159.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",313
@@ -1137,7 +1137,7 @@ id,titre,prix,statut,motif_exclusion,niveau_risque,corrections_appliquees,rang_t
 4598,"ARCO Cama",529.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",245
 4606,"XELO Cómoda",229.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",818
 4608,"PASTEL KI Cómoda",199.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",303
-4609,"GALAXY HT Cómoda",229.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",666
+4609,"GALAXY HT Cómoda",229.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",667
 4613,"VH027 Sapateira",159.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",720
 4614,"PALM Consola",139.00,EXCLU,"éligible non inclus (au-delà de la cible)",MÉDIO,"description nettoyée, marque corrigée",
 4616,"ZEST Consola",149.00,EXCLU,"hors stock",OK,,
@@ -1173,7 +1173,7 @@ id,titre,prix,statut,motif_exclusion,niveau_risque,corrections_appliquees,rang_t
 4687,"PORTO Sofá Chaise Longue",729.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",233
 4691,"LOVI Aparador",699.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",357
 4692,"LOVI Base TV",399.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",406
-4693,"LOVI Consola",299.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",657
+4693,"LOVI Consola",299.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",658
 4694,"LOVI Mesa de Jantar",699.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",520
 4696,"OFFICE Cadeira",139.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",636
 4697,"OFFICE Cadeira",179.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",503
@@ -1181,20 +1181,20 @@ id,titre,prix,statut,motif_exclusion,niveau_risque,corrections_appliquees,rang_t
 4700,"KMAX 0978 Cadeirão",549.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",80
 4701,"ALINA Sofá Chaise Longue",739.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",232
 4704,"CHELSEA Sofá Chaise Longue Reversível",299.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",166
-4706,"TLT1829 Mesa de Bar",149.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",681
+4706,"TLT1829 Mesa de Bar",149.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",682
 4707,"TLT1830 Mesa de Bar Retangular",229.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",948
-4711,"TLT1749 Mesa de Exterior",139.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",689
+4711,"TLT1749 Mesa de Exterior",139.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",690
 4712,"10118 Espreguiçadeira c/ Rodas",129.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",834
 4718,"10872 Cadeirão c/ Almofada",119.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",971
 4719,"10872 Sofá 2 Lugares c/ Almofadas",229.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",949
-4726,"SAKURA Pack 6 Cadeiras",269.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",660
+4726,"SAKURA Pack 6 Cadeiras",269.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",661
 4727,"BENNY Sofá Chaise Longue",1339.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",16
-4728,"CALISTA Pack 2 Cadeiras",169.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",675
+4728,"CALISTA Pack 2 Cadeiras",169.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",676
 4735,"GH-25003 Pack 4 Cadeiras",156.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",424
 4736,"GH-25002 Pack 4 Cadeiras",156.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",544
 4737,"GH-25004 Pack 4 Cadeiras",216.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",418
 4738,"GH-25005 Pack 4 Cadeiras",196.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",420
-4745,"TRAVIS Cómoda",199.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",668
+4745,"TRAVIS Cómoda",199.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",669
 4746,"TRAVIS Roupeiro",459.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",868
 4747,"TRAVIS Secretária",169.00,EXCLU,"éligible non inclus (au-delà de la cible)",MÉDIO,"description nettoyée, marque corrigée",
 4753,"CANNES Camiseiro",159.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",559
@@ -1291,7 +1291,7 @@ id,titre,prix,statut,motif_exclusion,niveau_risque,corrections_appliquees,rang_t
 5123,"K40209M Cadeirão",329.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",267
 5126,"MONA Mesa de Cabeceira",129.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",640
 5128,"MONA Cómoda",319.00,EXCLU,"hors stock",OK,,
-5133,"YURI Conjunto de Mesa e Cadeiras",188.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",672
+5133,"YURI Conjunto de Mesa e Cadeiras",188.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",673
 5134,"EMI Conjunto de Mesa e Cadeiras",189.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",623
 5135,"HANA & SAKURA Conjunto de Mesa e Cadeiras",336.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",590
 5136,"EVORA HT - ROUPEIRO 5 PORTAS C/ 3 ESPELHOS VERDE + DAB LEFKAS",979.00,EXCLU,"aucune image ; hors stock ; image placeholder",OK,,
@@ -1311,7 +1311,7 @@ id,titre,prix,statut,motif_exclusion,niveau_risque,corrections_appliquees,rang_t
 5203,"KENZO - CAMA CARVALHO / BRANCO - 195 X 150",549.00,EXCLU,"aucune image ; image placeholder",OK,,
 5204,"KENZO - MESA DE CABECEIRA 2 GAVETAS CARVALHO / BRANCO",169.00,EXCLU,"aucune image ; image placeholder",OK,,
 5205,"KENZO - CÓMODA 3 GAVETAS CARVALHO / BRANCO",419.00,EXCLU,"aucune image ; image placeholder",OK,,
-5206,"SKY Mesa de Jantar",279.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",658
+5206,"SKY Mesa de Jantar",279.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",659
 5207,"PULP Vitrine",399.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",119
 5212,"ENJOY Base TV",139.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",318
 5218,"BASIC Base TV",179.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",381
@@ -1328,7 +1328,7 @@ id,titre,prix,statut,motif_exclusion,niveau_risque,corrections_appliquees,rang_t
 5232,"MELINA Mesa de Jantar",369.00,EXCLU,"hors stock",OK,,
 5233,"MELINA Roupeiro",1109.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",565
 5234,"VICI Vitrine",649.00,EXCLU,"hors stock",OK,,
-5235,"LIMA Mesa de Jantar",199.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",669
+5235,"LIMA Mesa de Jantar",199.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",670
 5236,"LIMA KL - ROUPEIRO FIM LINHA",639.00,EXCLU,"aucune image ; hors stock ; image placeholder",OK,,
 5237,"LIMA Roupeiro",349.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",265
 5238,"FIORINO Mesa de Jantar",119.00,EXCLU,"hors stock",OK,,
@@ -1706,13 +1706,13 @@ id,titre,prix,statut,motif_exclusion,niveau_risque,corrections_appliquees,rang_t
 6691,"HE097 Cadeira de Baloiço",169.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",959
 6692,"HE098 Cadeira de Baloiço",139.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",968
 6693,"KMAX 059 (05917812) - SOFÁ 1 LUGAR CASTANHO (PELE) (90CM X 98CM X 95CM) fim linhaKMAX 059 (05917812) - SOFÁ 1 LUGAR CASTANHO (PE",199.00,EXCLU,"aucune image ; image placeholder",OK,,
-6694,"KMAX 059 Sofá Relax",399.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",701
+6694,"KMAX 059 Sofá Relax",399.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",653
 6697,"TETRIS Sofá Puff Chaise Longue",249.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",185
 6702,"MIRO Vitrine",469.00,EXCLU,"hors stock",OK,,
 6704,"MADRID Sofá Relax",559.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",322
 6706,"EUROPA Base TV",268.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",707
 6707,"MR PRINCE Cama",299.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",275
-6723,"MASON Sofá de Canto c/ Cama e Baú",1190.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",694
+6723,"MASON Sofá de Canto c/ Cama e Baú",1190.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",695
 6725,"CHAMPION 02 Quarto Juvenil",162.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",198
 6727,"AITANA Sofá Canto C/ Chaise Longue",1189.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",222
 6729,"BOSS Cama",299.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",168
@@ -1747,9 +1747,9 @@ id,titre,prix,statut,motif_exclusion,niveau_risque,corrections_appliquees,rang_t
 7242,"MR PASSION Cama C/ Estrado",349.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",760
 7244,"KMAX D2507 Cadeirão Relax Elevatório",439.00,INCLUS,,MÉDIO,"marque corrigée",525
 7245,"RIADE Sofá de Canto",1190.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",796
-7254,"KMAX DR 020 Base TV",199.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",670
+7254,"KMAX DR 020 Base TV",199.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",671
 7255,"KMAX 06 Camiseiro",229.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",711
-7256,"KMAX DR 028 Base TV",149.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",682
+7256,"KMAX DR 028 Base TV",149.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",683
 7355,"KMAX 1127 Sofá de Canto",1199.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",886
 7356,"KMAX - DR Cómoda",129.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",321
 7360,"F022 Sofá Chaise Longue",599.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",576
@@ -1783,7 +1783,7 @@ id,titre,prix,statut,motif_exclusion,niveau_risque,corrections_appliquees,rang_t
 8169,"ESTELLA Cama Dupla C/ Gaveta",419.00,EXCLU,"hors stock",OK,,
 8174,"BASIC 07 Aparador",369.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",132
 8969,"SPIRIT Aparador",649.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",747
-8990,"ALDO Base TV",159.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",677
+8990,"ALDO Base TV",159.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",678
 8991,"ALDO Aparador",219.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",493
 8992,"BOLLO BO11 AI Mesa de Centro",129.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",510
 8993,"VILELA Sofá Chaise Longue c/ Cama, Puffs e Baú de Arrumação",899.00,INCLUS,,MÉDIO,"description nettoyée",35
@@ -1802,7 +1802,7 @@ id,titre,prix,statut,motif_exclusion,niveau_risque,corrections_appliquees,rang_t
 9156,"MAJA 03 Base TV",199.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",779
 9157,"MAJA Aparador",229.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",435
 9165,"MD LINES Cama",345.00,INCLUS,,MÉDIO,"description nettoyée",4
-9166,"METROPOL Roupeiro",469.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",698
+9166,"METROPOL Roupeiro",469.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",699
 9167,"PIKOLIN Colchão Brio",374.00,INCLUS,,MÉDIO,"description nettoyée",130
 9168,"PIKOLIN Colchão Ritmo",385.00,INCLUS,,MÉDIO,"description nettoyée",126
 9169,"MD BELGRADO Cama",385.00,INCLUS,,MÉDIO,"description nettoyée",2
@@ -1820,7 +1820,7 @@ id,titre,prix,statut,motif_exclusion,niveau_risque,corrections_appliquees,rang_t
 10108,"PIKOLIN Colchão Yin 3.0",322.05,INCLUS,,MÉDIO,"description nettoyée",152
 10109,"LIMA Cama",438.00,EXCLU,"hors stock",OK,,
 10110,"PIKOLIN Colchão Bultex Platino",672.75,INCLUS,,MÉDIO,"description nettoyée",57
-10116,"AB800 Banqueta c/ Arrumação",149.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",683
+10116,"AB800 Banqueta c/ Arrumação",149.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",684
 10119,"KI 8 Cama",594.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",70
 10120,"KI 15 Cama",610.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",62
 10138,"KI FRAME Cama",555.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",77
@@ -1832,7 +1832,7 @@ id,titre,prix,statut,motif_exclusion,niveau_risque,corrections_appliquees,rang_t
 10382,"OAKLAND Conjunto de 2 Mesas",139.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",390
 10383,"JOYERO Espelho",119.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",641
 10386,"HE 4117 Cadeirão",229.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",377
-10388,"Sofa Chaise Longue Modular Reversivel Jds2187 (292Cm),Cor Bege",939.00,INCLUS,,MÉDIO,"titre normalisé (casse), description nettoyée, marque corrigée",695
+10388,"Sofa Chaise Longue Modular Reversivel Jds2187 (292Cm),Cor Bege",939.00,INCLUS,,MÉDIO,"titre normalisé (casse), description nettoyée, marque corrigée",696
 10389,"UNID.INT SAMSUNG CONSOLA  -AJ026TNJDKG",658.90,EXCLU,"aucune image ; hors stock ; image placeholder",OK,,
 10390,"UNID.INT SAMSUNG CONSOLA  -AJ035TNJDKG",758.90,EXCLU,"aucune image ; hors stock ; image placeholder",OK,,
 10391,"UNID.INT SAMSUNG CONSOLA  -AJ052TNJDKG",821.90,EXCLU,"aucune image ; hors stock ; image placeholder",OK,,
@@ -2439,7 +2439,7 @@ id,titre,prix,statut,motif_exclusion,niveau_risque,corrections_appliquees,rang_t
 11277,"MERRY Cadeirão",239.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",188
 11432,"LYDEN Aparador",129.00,EXCLU,"éligible non inclus (au-delà de la cible)",MÉDIO,"description nettoyée, marque corrigée",
 11433,"LYDEN Aparador c/ Garrafeira",139.00,EXCLU,"éligible non inclus (au-delà de la cible)",MÉDIO,"description nettoyée, marque corrigée",
-11434,"LYDEN Consola",119.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",692
+11434,"LYDEN Consola",119.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",693
 11435,"MERRY2 Cadeirão Giratório",269.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",178
 11454,"Sofa Md 3 Lugares Amarelo D-7099-2",239.00,EXCLU,"éligible non inclus (au-delà de la cible)",MÉDIO,"titre normalisé (casse), description nettoyée, marque corrigée",
 11455,"VIGO III Sofá c/ Chaise Reversível",749.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",51
@@ -2533,7 +2533,7 @@ id,titre,prix,statut,motif_exclusion,niveau_risque,corrections_appliquees,rang_t
 11883,"PRESTIGO Vitrine",479.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",96
 11884,"ARMARIO DE PARTELEIRAS 2PORTAS PRESTIGO (EXC. ONLINE)",339.00,EXCLU,"hors stock",OK,,
 11887,"PRESTIGO P6 Aparador",439.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",255
-11890,"LARA Base TV 2 Gavetas",159.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",678
+11890,"LARA Base TV 2 Gavetas",159.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",679
 11906,"ROYAL K104 Aparador",309.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",158
 11907,"ROYAL K154 Aparador",449.00,INCLUS,,MÉDIO,"description nettoyée, marque corrigée",105
 11916,"DIAMOND K104 Aparador",229.00,EXCLU,"hors stock",OK,,

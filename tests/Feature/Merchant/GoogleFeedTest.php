@@ -44,9 +44,12 @@ class GoogleFeedTest extends TestCase
         $this->assertNotFalse($xml);
         $this->assertStringContainsString('xmlns:g="http://base.google.com/ns/1.0"', $xml);
         $this->assertStringContainsString('<g:id>910001</g:id>', $xml);
-        $this->assertStringContainsString('<g:price>299.00 EUR</g:price>', $xml);
-        $this->assertStringContainsString('<g:sale_price>199.00 EUR</g:sale_price>', $xml);
-        $this->assertStringContainsString('<g:identifier_exists>yes</g:identifier_exists>', $xml);
+        $this->assertStringContainsString('<g:price>199.00 EUR</g:price>', $xml);
+        $this->assertStringNotContainsString('<g:sale_price>', $xml);
+        $this->assertStringContainsString('<g:identifier_exists>no</g:identifier_exists>', $xml);
+        $this->assertStringContainsString('<g:region>PT-11</g:region>', $xml);
+        $this->assertStringNotContainsString('<g:region>PT-20</g:region>', $xml);
+        $this->assertStringNotContainsString('<g:region>PT-30</g:region>', $xml);
         $this->assertStringContainsString('<g:country>PT</g:country>', $xml);
         $this->assertStringContainsString('<g:price>0.00 EUR</g:price>', $xml);
         $this->assertStringContainsString('<g:min_handling_time>1</g:min_handling_time>', $xml);
@@ -56,12 +59,12 @@ class GoogleFeedTest extends TestCase
 
         $response = $this->get('/'.$product->slug);
         $response->assertOk();
-        $response->assertSee('<h1 class="ProdutoNome">', false);
+        $response->assertSee('<h1 class="product-infor-name h3">', false);
         $response->assertSee('Sofá Auditável Merchant', false);
         $jsonLd = json_encode($dto->toJsonLd(), JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
         $response->assertSee($dto->toJsonLd()['offers']['price'], false);
         $response->assertSee('application/ld+json', false);
-        $this->assertSame($dto->formattedPrice(), '299.00 EUR');
+        $this->assertSame($dto->formattedPrice(), '199.00 EUR');
         $this->assertSame($dto->toJsonLd()['offers']['price'], '199.00');
         $this->assertStringContainsString($dto->toJsonLd()['offers']['price'], $response->getContent());
         $this->assertNotFalse(strpos($response->getContent(), '"price":"199.00"') !== false || strpos($response->getContent(), '"price": "199.00"') !== false || strpos($response->getContent(), $jsonLd) !== false);
@@ -91,8 +94,8 @@ class GoogleFeedTest extends TestCase
         }
 
         $this->get('/ajuda/politica-de-envios')
-            ->assertSee('Entrega em 1 a 3 dias úteis', false)
-            ->assertSee('Envio gratuito para todo o Portugal', false);
+            ->assertSee('Entrega em 1 a 3 dias úteis após a confirmação do pagamento', false)
+            ->assertSee('Envio gratuito em Portugal continental', false);
     }
 
     private function putJpeg(string $path): void

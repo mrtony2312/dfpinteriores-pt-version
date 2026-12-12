@@ -120,4 +120,30 @@ class CheckoutPageTest extends TestCase
             ->assertSee($deliveryText, false)
             ->assertDontSee('Faça a transferência de imediato', false);
     }
+
+    public function test_checkout_does_not_confirm_azores_or_madeira_online(): void
+    {
+        $product = Product::factory()->create([
+            'name' => 'Sofá Ilha',
+            'price' => 180.00,
+            'slug' => 'sofa-ilha',
+        ]);
+
+        $this->app->make(CartService::class)->add($product->id, null, 1);
+
+        $this->post(route('checkout.place'), [
+            'name' => 'Cliente Ilha',
+            'email' => 'ilha@example.com',
+            'phone' => '912026453',
+            'address' => 'Rua da Ilha 1',
+            'postal_code' => '9500-001',
+            'city' => 'Ponta Delgada',
+            'payment_method' => 'VIREMENT',
+            'shipping_method' => 'ENTREGA',
+            'terms' => '1',
+        ])->assertRedirect(route('checkout'))
+            ->assertSessionHasErrors('postal_code');
+
+        $this->assertSame(0, Order::query()->count());
+    }
 }

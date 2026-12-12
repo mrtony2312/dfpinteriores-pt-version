@@ -22,7 +22,7 @@ class CheckoutController extends Controller
 {
     public const SHIPPING = [
         'LEVANTAMENTO' => ['label' => 'Levantamento em loja', 'desc' => 'Grátis — pronto em 24-72h', 'cost' => 0.0],
-        'ENTREGA' => ['label' => 'Entrega ao domicílio', 'desc' => 'Grátis — 1 a 3 dias úteis em todo o Portugal', 'cost' => 0.0],
+        'ENTREGA' => ['label' => 'Entrega ao domicílio', 'desc' => 'Grátis — 1 a 3 dias úteis em Portugal continental, após confirmação do pagamento', 'cost' => 0.0],
     ];
 
     public const PAYMENT = [
@@ -81,6 +81,7 @@ class CheckoutController extends Controller
         }
 
         $billingSame = ! $request->boolean('billing_different');
+        $shipMethodInput = (string) $request->input('shipping_method', 'ENTREGA');
 
         $rules = [
             'name' => ['required', 'string', 'min:2', 'max:255'],
@@ -88,7 +89,9 @@ class CheckoutController extends Controller
             'phone' => ['required', 'string', 'max:32'],
             'nif' => ['nullable', 'string', 'max:32'],
             'address' => ['required', 'string', 'max:255'],
-            'postal_code' => ['nullable', 'string', 'max:16'],
+            'postal_code' => $shipMethodInput === 'LEVANTAMENTO'
+                ? ['nullable', 'string', 'max:16']
+                : ['required', 'string', 'max:16'],
             'city' => ['required', 'string', 'max:255'],
             'district' => ['nullable', 'string', 'max:80'],
             'notes' => ['nullable', 'string', 'max:2000'],
@@ -124,6 +127,13 @@ class CheckoutController extends Controller
         }
 
         $shipMethod = $data['shipping_method'] ?? 'ENTREGA';
+        if ($shipMethod === 'ENTREGA' && self::isAutonomousRegion((string) ($data['postal_code'] ?? ''))) {
+            return redirect()->route('checkout')
+                ->withErrors([
+                    'postal_code' => 'Para os Açores e a Madeira, o prazo e o custo são confirmados por e-mail antes do pagamento. Escreva para contacto@dfpinteriores.com. A encomenda online não fica concluída com o prazo de 1 a 3 dias.',
+                ])
+                ->withInput();
+        }
         $payMethod = $data['payment_method'];
         $shipCost = self::SHIPPING[$shipMethod]['cost'];
         $subtotal = (float) $cart['subtotal'];
@@ -199,6 +209,18 @@ class CheckoutController extends Controller
     /**
      * Date ferme communiquée au client : 3 jours ouvrés après la réception du comprovativo.
      */
+    public static function isAutonomousRegion(string $postalCode): bool
+    {
+        $digits = preg_replace('/\D/', '', $postalCode) ?? '';
+        if (strlen($digits) < 4) {
+            return false;
+        }
+
+        $prefix = (int) substr($digits, 0, 4);
+
+        return $prefix >= 9000 && $prefix <= 9999;
+    }
+
     public static function deliveryDate(Order $order): Carbon
     {
         $cursor = ($order->updated_at ?? now())->copy()->startOfDay();

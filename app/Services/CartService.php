@@ -51,8 +51,8 @@ class CartService
     public function add(int $productId, ?int $variation = null, int $qtd = 1): void
     {
         $product = Product::with('images')->find($productId);
-        if (! $product) {
-            return;
+        if (! $product || ! $product->in_stock) {
+            abort(422, 'Este artigo não está em stock no armazém.');
         }
 
         $qtd = max(1, $qtd);

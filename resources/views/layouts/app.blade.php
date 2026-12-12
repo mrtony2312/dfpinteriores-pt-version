@@ -255,7 +255,7 @@
                                             <use xlink:href="/media/categorias/icons/descontos70.svg#descontos70"
                                                 href="/media/categorias/icons/descontos70.svg#descontos70"></use>
                                         </svg>
-                                        Descontos até 70%
+                                        Seleção
                                     </a>
                                 </li>
                                 <li>
@@ -900,7 +900,7 @@
                                                         href="/media/categorias/icons/descontos70.svg#descontos70"></use>
                                                 </svg>
 
-                                                Descontos até 70%
+                                                Seleção
                                             </a>
                                         </li>
                                         <li>
@@ -1497,232 +1497,49 @@
                     },
                     "Stickers": {
                         "": "Nenhum",
-                        "EnvioImediato": "Envio Imediado",
+                        "EnvioImediato": "Em stock",
                         "BestSeller": "Best Seller",
                         "EnvioGratis": "Envio Gr\u00e1tis",
-                        "PrecoMaisBaixo": "Pre\u00e7o mais baixo",
+                        "PrecoMaisBaixo": "Seleção",
                         "Saldos": "Saldos",
                         "TudoCusto": "Tudo Custo",
                         "BlackFriday": "BlackFriday",
                         "Cobranca": "Cobranca",
-                        "70desc": "70% desconto",
+                        "70desc": "Seleção",
                         "ExcOnline": "Exclus\u00edvo Online"
                     },
                     "metodos_envio": {
+                        "ENTREGA": {
+                            "nome": "Entrega ao domicílio",
+                            "descricao": "Grátis em Portugal continental, 1 a 3 dias úteis após confirmação do pagamento",
+                            "valor": 0,
+                            "iva": 23,
+                            "range_cp": {
+                                "1000-8999": 0
+                            }
+                        },
                         "LEVANTAMENTO": {
-                            "nome": "Levantamento em Armaz\u00e9m (Standard) ",
-                            "descricao": "Escolha o armazem de levantamento",
-                            "cor": "#D2B48C",
+                            "nome": "Levantamento em loja",
+                            "descricao": "Grátis, pronto em 24 a 72h na loja de Vendas Novas",
                             "valor": 0,
                             "range_cp": {
-                                "1000-9999": 0
-                            },
-                            "tracklink": "https:\/\/www.ctt.pt\/TRACKCODE"
-                        },
-                        "ENTPORTA": {
-                            "nome": "Entrega \u00e0 porta",
-                            "descricao": "Encomenda entregue \u00e0 porta da rua ao lado do cami\u00e3o",
-                            "cor": "#D2B48C",
-                            "valor": 45,
-                            "iva": 23,
-                            "range_cp": {
-                                "1000-8999": 45,
-                                "9000-9999": 400
-                            },
-                            "tracklink": "https:\/\/www.ctt.pt\/TRACKCODE"
-                        },
-                        "ENTCASA": {
-                            "nome": "Entrega em casa",
-                            "descricao": "Encomenda entregue em casa do cliente",
-                            "cor": "#D2B48C",
-                            "valor": 69,
-                            "iva": 23,
-                            "range_cp": {
-                                "1000-8999": 69,
-                                "9000-9999": 400
-                            },
-                            "tracklink": "https:\/\/www.ctt.pt\/TRACKCODE"
-                        },
-                        "GRATIS": {
-                            "nome": "Entrega Gr\u00e1tis",
-                            "descricao": "Entrega em casa do cliente",
-                            "cor": "#D2B48C",
-                            "valor": 0,
-                            "iva": 23,
-                            "range_cp": {
-                                "1000-8999": 0,
-                                "9000-9999": 30
-                            },
-                            "tracklink": "https:\/\/www.ctt.pt\/TRACKCODE"
-                        },
-                        "EXP4": {
-                            "nome": "Entrega Expresso",
-                            "descricao": "Entrega em casa do cliente",
-                            "cor": "#D2B48C",
-                            "valor": 4.9,
-                            "iva": 23,
-                            "range_cp": {
-                                "1000-8999": 4.9,
-                                "9000-9999": 49
-                            },
-                            "tracklink": "https:\/\/www.ctt.pt\/TRACKCODE"
-                        },
-                        "EXP9": {
-                            "nome": "Entrega Expresso",
-                            "descricao": "Entrega em casa do cliente",
-                            "cor": "#D2B48C",
-                            "valor": 9.9,
-                            "iva": 23,
-                            "range_cp": {
-                                "1000-8999": 9.9,
-                                "9000-9999": 49
-                            },
-                            "tracklink": "https:\/\/www.ctt.pt\/TRACKCODE"
-                        },
-                        "EXP19": {
-                            "nome": "Entrega Expresso 19",
-                            "descricao": "Entrega em casa do cliente",
-                            "cor": "#D2B48C",
-                            "valor": 19.9,
-                            "iva": 23,
-                            "range_cp": {
-                                "1000-8999": 19.9,
-                                "9000-9999": 99
-                            },
-                            "tracklink": "https:\/\/www.ctt.pt\/TRACKCODE"
+                                "1000-8999": 0
+                            }
                         }
                     },
                     "metodos_pagamento": {
-                        "EUPAGO_MB": {
-                            "icon": "mb.png",
-                            "nome": "Multibanco eupago",
-                            "nomeFront": "Multibanco",
-                            "descricao": "Pague na caixa Multibanco ou Homebanking",
+                        "VIREMENT": {
+                            "nome": "Transferência bancária",
+                            "nomeFront": "Transferência bancária",
+                            "descricao": "Pagamento por transferência para a conta DFP Interiores",
                             "custo": 0,
                             "minimo": 0,
-                            "minimocusto": 3,
+                            "minimocusto": 0,
                             "iva": 23,
-                            "disableEnvios": ["1"],
+                            "disableEnvios": [],
                             "visivel": true,
                             "default": true,
-                            "codigo_erp": "LP"
-                        },
-                        "WALLET_MB": {
-                            "icon": "mb.png",
-                            "nome": "Multibanco Wallet",
-                            "nomeFront": "Multibanco",
-                            "descricao": "Pague na caixa Multibanco ou Homebanking",
-                            "custo": 0,
-                            "minimo": 0,
-                            "minimocusto": 3,
-                            "iva": 23,
-                            "disableEnvios": ["1"],
-                            "visivel": false,
-                            "default": true,
-                            "codigo_erp": "LP"
-                        },
-                        "EUPAGO_MBWAY": {
-                            "icon": "mbway.png",
-                            "nome": "MB Way Eupago",
-                            "nomeFront": "MB Way",
-                            "descricao": "Pague com o seu telem\u00f3vel",
-                            "descricao2": "",
-                            "extra": {
-                                "html": "<div class='ExtraMbway'><span class='label'>Insira o n\u00famero de telemovel MBWay<\/span>\n                    <input type='number' \n                        @input='validaCamposExtraPagamento' \n                        name='pagamento_mbway'\n                        class='form-control' placeholder='N\u00ba de telemovel'>\n                    <small>Se ainda n\u00e3o instalou a aplica\u00e7\u00e3o MBWay no smartphone ou ainda n\u00e3o aderiu ao servi\u00e7o MBWay, por favor consulte este <a target='_blank' href='https:\/\/www.mbway.pt\/adesao-utilizadores\/'>link<\/a><\/small><\/div>",
-                                "validation": {
-                                    "field": "pagamento_mbway",
-                                    "rule": "telemovel",
-                                    "message": "Insira um n\u00famero de telemovel com MBWay associado"
-                                }
-                            },
-                            "custo": 0,
-                            "minimo": 0,
-                            "minimocusto": 3,
-                            "iva": 23,
-                            "disableEnvios": ["1"],
-                            "visivel": true,
-                            "codigo_erp": "LP"
-                        },
-                        "WALLET_MBWAY": {
-                            "icon": "mbway.png",
-                            "nome": "MB Way wallet",
-                            "nomeFront": "MB Way",
-                            "descricao": "Pague com o seu telemovel",
-                            "extra": "<label>Insira o n\u00famero de telemovel MBWay<\/label>\n                <input type='number' \n                    data-msg-required='Insira um numero de telemovel v\u00e1lido'\n                    class='form-control' placeholder='N\u00ba de telemovel' name='cliente[mbway]'>\n                <small>Se ainda n\u00e3o instalou a aplica\u00e7\u00e3o MBWay no smartphone ou ainda n\u00e3o aderiu ao servi\u00e7o MBWay, por favor consulte este <a target='_blank' href='https:\/\/www.mbway.pt\/adesao-utilizadores\/'>link<\/a><\/small>",
-                            "custo": 0,
-                            "minimo": 0,
-                            "minimocusto": 3,
-                            "iva": 23,
-                            "disableEnvios": ["1"],
-                            "visivel": true,
-                            "codigo_erp": "LP"
-                        },
-                        "SCALAPAY": {
-                            "icon": "scalapay.png",
-                            "nome": "Scalapay",
-                            "nomeFront": "Scalapay",
-                            "descricao": "Pagamento em <b>3x<\/b> sem juros, <b>PRESTACAO3\u20ac<\/b> por m\u00eas.<br>Pagamento em <b>4x<\/b> sem juros, <b>PRESTACAO4\u20ac<\/b> por m\u00eas.",
-                            "iva": 23,
-                            "custo": 0,
-                            "minimo": 0,
-                            "minimocusto": 3,
-                            "disableEnvios": [1],
-                            "visivel": true,
-                            "default": false,
-                            "codigo_erp": "SP"
-                        },
-                        "SEQURA": {
-                            "icon": "sequra.png",
-                            "nome": "Sequra",
-                            "nomeFront": "Sequra",
-                            "descricao": "Pagamento em presta\u00e7\u00f5es",
-                            "custo": 0,
-                            "minimo": 0,
-                            "minimocusto": 3,
-                            "iva": 23,
-                            "disableEnvios": ["1"],
-                            "visivel": true,
-                            "default": true,
-                            "codigo_erp": "SQ"
-                        },
-                        "EUPAGO_CC": {
-                            "icon": "cc.png",
-                            "nome": "Visa Eupago",
-                            "nomeFront": "Cart\u00e3o de Cr\u00e9dito",
-                            "descricao": "Visa \/ Mastercard",
-                            "custo": 0,
-                            "minimo": 0,
-                            "minimocusto": 3,
-                            "iva": 23,
-                            "disableEnvios": ["1"],
-                            "visivel": true,
-                            "codigo_erp": "LP"
-                        },
-                        "EUPAGO_COFIDIS": {
-                            "icon": "cofidis.png",
-                            "nome": "Cofidis Eupago",
-                            "nomeFront": "Cofidis",
-                            "descricao": "Pagamento em presta\u00e7\u00f5es",
-                            "custo": 0,
-                            "minimo": 0,
-                            "minimocusto": 3,
-                            "iva": 23,
-                            "disableEnvios": ["1"],
-                            "visivel": true,
-                            "codigo_erp": "CR"
-                        },
-                        "STRIPE": {
-                            "id": "STRIPE",
-                            "nome": "Visa Stripe",
-                            "nomeFront": "Cart\u00e3o de Cr\u00e9dito",
-                            "descricao": "Cart\u00e3o de Cr\u00e9dito &nbsp;&nbsp;<img src=\"%root%template\/images\/paypal.png\" alt=\"Pagamento por Paypal\">",
-                            "descricao2": "Cart\u00e3o de cr\u00e9dito",
-                            "custo": 0,
-                            "minimo": 0,
-                            "minimocusto": 3,
-                            "iva": 23,
-                            "disableEnvios": ["1"],
-                            "visivel": false
+                            "codigo_erp": "TR"
                         }
                     }
                 };

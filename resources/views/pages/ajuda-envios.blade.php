@@ -23,26 +23,29 @@
         <div class="col-sm-12">
 
             <h2>1. Zona de entrega</h2>
-            <p>A DFP Interiores efetua entregas <b>exclusivamente em Portugal</b> (Portugal
-            Continental e Regiões Autónomas dos Açores e da Madeira). Não são realizadas
-            entregas para fora do território nacional português.</p>
+            <p>A DFP Interiores conclui encomendas online com entrega ao domicílio
+            <b>em Portugal continental</b>. Não são realizadas entregas para fora de Portugal.</p>
+            <p>Açores e Madeira: a encomenda <b>não fica concluída neste checkout</b>.
+            O custo real (0,00 € ou o valor então indicado) e o prazo real são confirmados
+            por e-mail, <b>antes do pagamento</b>, através de
+            <a href="mailto:contacto@dfpinteriores.com">contacto@dfpinteriores.com</a>.</p>
 
             <h2>2. Prazos de entrega</h2>
-            <p>Para os artigos disponíveis em stock:</p>
+            <p>Para os artigos em stock no armazém de Vendas Novas, com entrega em Portugal continental:</p>
             <ul>
-                <li><b>Preparação da encomenda:</b> 1 dia útil.</li>
-                <li><b>Transporte:</b> até 2 dias úteis, para todo o Portugal.</li>
+                <li><b>Preparação da encomenda:</b> 1 dia útil, a contar da confirmação do pagamento por transferência.</li>
+                <li><b>Transporte:</b> até 2 dias úteis.</li>
             </ul>
             <p style="font-size:16px;">
-                <b>Entrega em 1 a 3 dias úteis (preparação: 1 dia útil).</b>
+                <b>Entrega em 1 a 3 dias úteis após a confirmação do pagamento (preparação: 1 dia útil).</b>
             </p>
-            <p>Os prazos são contados em dias úteis, a partir da confirmação do pagamento.
-            Envio disponível em Portugal Continental e nas Regiões Autónomas dos Açores e da Madeira.</p>
+            <p>Este prazo não se aplica a artigos que não estejam fisicamente nesse armazém.
+            Esses artigos não são vendidos com a menção «1 a 3 dias» e não podem ser adicionados ao carrinho.</p>
 
             <h2>3. Custos de envio</h2>
-            <p><b>Envio gratuito para todo o Portugal</b>, sem valor mínimo de encomenda.
-            O custo de transporte apresentado ao cliente antes da finalização da compra é
-            sempre <b>0,00 €</b>.</p>
+            <p><b>Envio gratuito em Portugal continental</b>, sem valor mínimo de encomenda.
+            O custo de transporte apresentado antes da finalização da compra é
+            sempre <b>0,00 €</b>. Não é acrescentado qualquer custo de preparação ou de transportadora no pagamento.</p>
 
             <h2>4. Receção da encomenda</h2>
             <p>No momento da entrega, o cliente deve verificar o estado da embalagem e dos

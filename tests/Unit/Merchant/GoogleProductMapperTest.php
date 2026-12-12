@@ -36,10 +36,10 @@ class GoogleProductMapperTest extends TestCase
         $this->assertSame('3737', $dto->id);
         $this->assertSame('DFP Interiores', $dto->brand);
         $this->assertSame('00033000000151', $dto->mpn);
-        $this->assertTrue($dto->identifierExists);
+        $this->assertFalse($dto->identifierExists);
         $this->assertNull($dto->gtin);
-        $this->assertSame(799.0, $dto->priceValue);
-        $this->assertSame(299.0, $dto->salePriceValue);
+        $this->assertSame(299.0, $dto->priceValue);
+        $this->assertNull($dto->salePriceValue);
         $this->assertSame('299.00', $dto->toJsonLd()['offers']['price']);
         $this->assertSame('EUR', $dto->toJsonLd()['offers']['priceCurrency']);
         $this->assertSame(Availability::InStock, $dto->availability);

@@ -270,7 +270,7 @@
                                 <div class="swiper-wrapper">
                                     <div class="swiper-slide">
                                         <div class="text-adver text-white text-caption">
-                                            Descontos até 70% em sofás e mobiliário
+                                            Seleção de sofás e mobiliário
                                             <span class="br-line bg-white"></span>
                                             <a href="/descontos70" class="fw-semibold link-underline">Ver agora</a>
                                         </div>
@@ -345,7 +345,7 @@
                                         </li>
                                     @endforeach
                                     <li class="menu-item">
-                                        <a href="/descontos70" class="item-link"><span class="text">Descontos</span></a>
+                                        <a href="/descontos70" class="item-link"><span class="text">Seleção</span></a>
                                     </li>
                                 </ul>
                             </nav>
@@ -405,7 +405,7 @@
                             <a href="/{{ $cat->slug }}" class="mb-menu-link">{{ $cat->displayName() }}</a>
                         </li>
                     @endforeach
-                    <li class="nav-mb-item"><a href="/descontos70" class="mb-menu-link">Descontos até 70%</a></li>
+                    <li class="nav-mb-item"><a href="/descontos70" class="mb-menu-link">Seleção</a></li>
                     <li class="nav-mb-item"><a href="/artigosExclusivosOnline" class="mb-menu-link">Exclusivos online</a></li>
                     <li class="nav-mb-item"><a href="/lojas" class="mb-menu-link">Lojas</a></li>
                     <li class="nav-mb-item"><a href="/contactos" class="mb-menu-link">Contactos</a></li>
@@ -456,7 +456,7 @@
                     <span class="text-caption fw-medium">Pesquisas populares:</span>
                     <div class="list-popular">
                         <a href="/sofas" class="popular-item text-caption fw-medium">Sofás</a>
-                        <a href="/descontos70" class="popular-item text-caption fw-medium">Descontos</a>
+                        <a href="/descontos70" class="popular-item text-caption fw-medium">Seleção</a>
                         <a href="/descanso" class="popular-item text-caption fw-medium">Descanso</a>
                         <a href="/mobiliario" class="popular-item text-caption fw-medium">Mobiliário</a>
                     </div>

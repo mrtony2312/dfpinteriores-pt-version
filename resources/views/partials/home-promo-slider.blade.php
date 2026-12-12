@@ -8,9 +8,9 @@
             'eager' => true,
         ],
         [
-            'href' => '/descontos70',
-            'alt' => 'Black Fridays — descontos até 70%',
-            'file' => 'black_fridays',
+            'href' => '/mobiliario',
+            'alt' => 'Conforto para todos os dias',
+            'file' => 'emma',
         ],
     ];
 
