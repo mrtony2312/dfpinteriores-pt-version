@@ -132,13 +132,10 @@ final class GoogleFeedGenerator
         if ($item->size) {
             $x .= $this->c('g:size', $item->size);
         }
-        foreach (MerchantPolicy::shippingRegions() as $region) {
-            $x .= "      <g:shipping>\n";
-            $x .= '        <g:country>'.$this->esc(MerchantPolicy::targetCountry()).'</g:country>'."\n";
-            $x .= '        <g:region>'.$this->esc($region).'</g:region>'."\n";
-            $x .= '        <g:price>'.$this->esc(PriceFormatter::format(MerchantPolicy::shippingPrice(), MerchantPolicy::currency())).'</g:price>'."\n";
-            $x .= "      </g:shipping>\n";
-        }
+        $x .= "      <g:shipping>\n";
+        $x .= '        <g:country>'.$this->esc(MerchantPolicy::targetCountry()).'</g:country>'."\n";
+        $x .= '        <g:price>'.$this->esc(PriceFormatter::format(MerchantPolicy::shippingPrice(), MerchantPolicy::currency())).'</g:price>'."\n";
+        $x .= "      </g:shipping>\n";
         $x .= $this->t('g:min_handling_time', (string) MerchantPolicy::handlingMin());
         $x .= $this->t('g:max_handling_time', (string) MerchantPolicy::handlingMax());
         $x .= $this->t('g:min_transit_time', (string) MerchantPolicy::transitMin());

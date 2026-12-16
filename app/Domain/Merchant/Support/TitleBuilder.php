@@ -17,7 +17,7 @@ final class TitleBuilder
     {
         $title = self::clean($name);
 
-        if (self::looksAllCaps($title)) {
+        if (self::looksAllCaps($title) || self::excessiveCaps($title)) {
             $title = self::titleCase($title);
         }
 
@@ -34,6 +34,18 @@ final class TitleBuilder
         $value = preg_replace('/\s+/u', ' ', $value) ?? '';
 
         return trim($value);
+    }
+
+    private static function excessiveCaps(string $s): bool
+    {
+        $letters = preg_replace('/[^\p{L}]/u', '', $s) ?? '';
+        if (mb_strlen($letters) < 8) {
+            return false;
+        }
+
+        $upper = preg_replace('/[^\p{Lu}]/u', '', $s) ?? '';
+
+        return (mb_strlen($upper) / mb_strlen($letters)) >= 0.7;
     }
 
     private static function looksAllCaps(string $s): bool

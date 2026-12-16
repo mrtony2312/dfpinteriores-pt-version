@@ -47,9 +47,7 @@ class GoogleFeedTest extends TestCase
         $this->assertStringContainsString('<g:price>199.00 EUR</g:price>', $xml);
         $this->assertStringNotContainsString('<g:sale_price>', $xml);
         $this->assertStringContainsString('<g:identifier_exists>no</g:identifier_exists>', $xml);
-        $this->assertStringContainsString('<g:region>PT-11</g:region>', $xml);
-        $this->assertStringNotContainsString('<g:region>PT-20</g:region>', $xml);
-        $this->assertStringNotContainsString('<g:region>PT-30</g:region>', $xml);
+        $this->assertStringNotContainsString('<g:region>', $xml);
         $this->assertStringContainsString('<g:country>PT</g:country>', $xml);
         $this->assertStringContainsString('<g:price>0.00 EUR</g:price>', $xml);
         $this->assertStringContainsString('<g:min_handling_time>1</g:min_handling_time>', $xml);

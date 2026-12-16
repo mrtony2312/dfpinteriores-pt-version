@@ -9,6 +9,7 @@ use App\Domain\Merchant\Support\TitleBuilder;
 use App\DTO\Merchant\GoogleProductData;
 use App\Models\Product;
 use Illuminate\Support\Arr;
+use Illuminate\Support\Collection;
 use Illuminate\Support\Str;
 
 final class GoogleProductMapper
@@ -167,7 +168,12 @@ final class GoogleProductMapper
         $price = (float) $product->price;
 
         $images = $product->relationLoaded('images') ? $product->images : $product->images()->get();
-        $imgUrls = $images->pluck('path')->filter()->map(fn ($path) => $this->assetUrl((string) $path))->values();
+        $paths = $images->pluck('path')->filter()->map(fn ($path) => (string) $path)->values();
+        $paths = $this->rankImagePaths($paths);
+        if ($paths->isNotEmpty()) {
+            $this->ensureDisplayImage($paths->first());
+        }
+        $imgUrls = $paths->map(fn (string $path) => $this->assetUrl($path))->values();
 
         $gtin = Gtin::normalize($product->ean);
         $mpn = $product->sku ? (string) $product->sku : null;
@@ -176,6 +182,9 @@ final class GoogleProductMapper
         $gc = $this->googleCategory($product);
         $color = $this->singleAttribute($product, ['COR', 'color', 'cor']);
         $size = $this->singleAttribute($product, ['MEDIDA', 'TAMANHO', 'size', 'tamanho']);
+        if ($size !== null && preg_match('/\d+\s*(cm|mm)|\d+\s*x\s*\d+/iu', $size) === 1) {
+            $size = null;
+        }
 
         return new GoogleProductData(
             id: (string) $product->id,
@@ -361,7 +370,85 @@ final class GoogleProductMapper
 
         $encoded = implode('/', array_map('rawurlencode', explode('/', $path)));
 
-        return MerchantPolicy::baseUrl().'/'.$encoded;
+        return MerchantPolicy::baseUrl().'/'.$encoded.'?v=4';
+    }
+
+    /**
+     * Prefer a photo already large enough for Merchant Center, then the largest file.
+     *
+     * @param  Collection<int, string>  $paths
+     * @return Collection<int, string>
+     */
+    private function rankImagePaths($paths)
+    {
+        return $paths->sortByDesc(function (string $path): int {
+            $info = $this->imageInfo($path);
+
+            if ($info === null) {
+                return 0;
+            }
+
+            $minSide = min($info[0], $info[1]);
+
+            return ($minSide >= 500 ? 1_000_000_000 : 0) + ($info[0] * $info[1]);
+        })->values();
+    }
+
+    /**
+     * Google warns, then disapproves, when the shorter side is under 500 px.
+     * Tiny files are also flagged as low quality.
+     */
+    private function ensureDisplayImage(string $path): void
+    {
+        $file = public_path(ltrim($path, '/'));
+        $info = is_file($file) ? @getimagesize($file) : false;
+        if ($info === false) {
+            return;
+        }
+
+        $bytes = filesize($file) ?: 0;
+        $minSide = min($info[0], $info[1]);
+        if ($minSide >= 500 && $bytes >= 16000) {
+            return;
+        }
+
+        $scale = max(800 / max(1, $minSide), 1);
+        $width = (int) max(1, round($info[0] * $scale));
+        $height = (int) max(1, round($info[1] * $scale));
+        $source = match ($info[2]) {
+            IMAGETYPE_JPEG => @imagecreatefromjpeg($file),
+            IMAGETYPE_PNG => @imagecreatefrompng($file),
+            IMAGETYPE_WEBP => function_exists('imagecreatefromwebp') ? @imagecreatefromwebp($file) : false,
+            default => false,
+        };
+        if ($source === false) {
+            return;
+        }
+
+        $canvas = imagecreatetruecolor($width, $height);
+        imagecopyresampled($canvas, $source, 0, 0, 0, 0, $width, $height, $info[0], $info[1]);
+        match ($info[2]) {
+            IMAGETYPE_JPEG => imagejpeg($canvas, $file, 90),
+            IMAGETYPE_PNG => imagepng($canvas, $file, 6),
+            IMAGETYPE_WEBP => function_exists('imagewebp') ? imagewebp($canvas, $file, 90) : null,
+            default => null,
+        };
+        imagedestroy($source);
+        imagedestroy($canvas);
+    }
+
+    /**
+     * @return array{0: int, 1: int}|null
+     */
+    private function imageInfo(string $path): ?array
+    {
+        $file = public_path(ltrim($path, '/'));
+        $info = is_file($file) ? @getimagesize($file) : false;
+        if ($info === false) {
+            return null;
+        }
+
+        return [$info[0], $info[1]];
     }
 
     private function isPlaceholder(?string $path): bool
