@@ -82,7 +82,7 @@ Route::get('/sitemap.xml', function () {
             flush();
         });
 
-        Product::query()->whereHas('images')->where('price', '>', 0)
+        Product::query()->visibleOnStore()->whereHas('images')->where('price', '>', 0)
             ->orderBy('id')->chunk(500, function ($chunk) use ($write) {
                 foreach ($chunk as $p) {
                     $seg = implode('/', array_map('rawurlencode', explode('/', ltrim((string) $p->slug, '/'))));

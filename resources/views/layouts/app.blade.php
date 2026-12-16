@@ -472,38 +472,6 @@
                                     <a href="#">
                                         <svg width="30" height="30" class="icon"
                                             xmlns="http://www.w3.org/2000/svg">
-                                            <use xlink:href="/media/categorias/icons/jardim.svg#jardim"
-                                                href="/media/categorias/icons/jardim.svg#jardim"></use>
-                                        </svg>
-                                        Mobiliário de exterior <span class='cross'></span></a>
-                                    <ul>
-
-                                        <li>
-                                            <a href="/cadeiras-exterior">Cadeiras </a>
-                                        </li>
-
-                                        <li>
-                                            <a href="/conjuntos">Conjuntos </a>
-                                        </li>
-
-                                        <li>
-                                            <a href="/mesas-exterior">Mesas </a>
-                                        </li>
-
-                                        <li>
-                                            <a href="/espreguicadeiras">Espreguiçadeiras </a>
-                                        </li>
-
-                                        <li>
-                                            <a href="/baloicos">Baloiços </a>
-                                        </li>
-                                        <li class='Tudo'><a href='/mobiliario-de-exterior'>Ver tudo</a>
-                                        </li>
-                                    </ul>
-                                <li>
-                                    <a href="#">
-                                        <svg width="30" height="30" class="icon"
-                                            xmlns="http://www.w3.org/2000/svg">
                                             <use xlink:href="/media/categorias/icons/camas.svg#camas"
                                                 href="/media/categorias/icons/camas.svg#camas"></use>
                                         </svg>
@@ -1181,62 +1149,6 @@
                                                                 <a href="/carpetes">Carpetes</a>
                                                             </li>
                                                         </ul>
-                                                    </li>
-
-
-                                                </ul>
-
-
-                                            </div>
-                                        <li>
-                                            <a href="#">
-                                                <svg width="30" height="30" class="icon"
-                                                    xmlns="http://www.w3.org/2000/svg">
-                                                    <use xlink:href="/media/categorias/icons/jardim.svg#jardim"
-                                                        href="/media/categorias/icons/jardim.svg#jardim"></use>
-                                                </svg>
-
-                                                Mobiliário de exterior
-                                            </a>
-                                            <div class="menuBox">
-                                                <ul style="padding-bottom:20px">
-                                                    <li class='Tudo'><a href='/mobiliario-de-exterior'>Ver tudo</a>
-                                                    </li>
-                                                </ul>
-                                                <ul style="padding-top:0px">
-
-
-
-                                                    <li>
-                                                        <a href="/cadeiras-exterior">Cadeiras</a>
-                                                    </li>
-
-
-
-
-                                                    <li>
-                                                        <a href="/conjuntos">Conjuntos</a>
-                                                    </li>
-
-
-
-
-                                                    <li>
-                                                        <a href="/mesas-exterior">Mesas</a>
-                                                    </li>
-
-
-
-
-                                                    <li>
-                                                        <a href="/espreguicadeiras">Espreguiçadeiras</a>
-                                                    </li>
-
-
-
-
-                                                    <li>
-                                                        <a href="/baloicos">Baloiços</a>
                                                     </li>
 
 

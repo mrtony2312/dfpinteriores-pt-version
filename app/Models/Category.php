@@ -12,6 +12,21 @@ use Illuminate\Support\Str;
 
 class Category extends Model
 {
+    /**
+     * Rayon « Mobiliário de exterior » et ses sous-catégories.
+     * Ces articles ne sont ni vendus sur le site ni envoyés à Merchant Center.
+     *
+     * @var list<string>
+     */
+    public const HIDDEN_SLUGS = [
+        'mobiliario-de-exterior',
+        'baloicos',
+        'cadeiras-exterior',
+        'conjuntos',
+        'espreguicadeiras',
+        'mesas-exterior',
+    ];
+
     public $incrementing = false;
 
     protected $keyType = 'int';
@@ -47,6 +62,39 @@ class Category extends Model
     public function getRouteKeyName(): string
     {
         return 'slug';
+    }
+
+    public function isHiddenFromStore(): bool
+    {
+        return in_array((string) $this->slug, self::HIDDEN_SLUGS, true);
+    }
+
+    /**
+     * @return list<int>
+     */
+    public static function hiddenIds(): array
+    {
+        static $ids = null;
+        if ($ids !== null && ! app()->runningUnitTests()) {
+            return $ids;
+        }
+
+        if (! Schema::hasTable('categories')) {
+            return $ids = [];
+        }
+
+        $parentIds = self::query()->whereIn('slug', self::HIDDEN_SLUGS)->pluck('id');
+
+        $ids = self::query()
+            ->whereIn('slug', self::HIDDEN_SLUGS)
+            ->orWhereIn('parent_id', $parentIds)
+            ->pluck('id')
+            ->map(fn ($id) => (int) $id)
+            ->unique()
+            ->values()
+            ->all();
+
+        return $ids;
     }
 
     /**
@@ -117,7 +165,8 @@ class Category extends Model
             }
         }
 
-        $result = array_values($keep);
+        $hidden = array_flip(self::hiddenIds());
+        $result = array_values(array_filter($keep, fn (int $id): bool => ! isset($hidden[$id])));
         $request->attributes->set('category_ids_with_products', $result);
 
         return $result;

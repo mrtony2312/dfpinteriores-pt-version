@@ -9,9 +9,7 @@ use Illuminate\Http\Request;
 
 class WishlistController extends Controller
 {
-    public function __construct(private WishlistService $wishlist)
-    {
-    }
+    public function __construct(private WishlistService $wishlist) {}
 
     public function toggle(Request $request)
     {
@@ -39,6 +37,7 @@ class WishlistController extends Controller
     public function page()
     {
         $products = Product::with('images')
+            ->visibleOnStore()
             ->whereIn('id', $this->wishlist->ids() ?: [0])
             ->get();
 

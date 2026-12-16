@@ -58,7 +58,6 @@ class AppServiceProvider extends ServiceProvider
                 'mobiliario',
                 'decoracao',
                 'descanso',
-                'mobiliario-de-exterior',
                 'mobiliario-2',
                 'decoracao-1',
             ];

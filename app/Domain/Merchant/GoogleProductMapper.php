@@ -131,6 +131,9 @@ final class GoogleProductMapper
         if ($this->matchesRestricted(Str::lower($product->name.' '.strip_tags((string) $product->short_description_html)))) {
             $excl[] = 'catégorie restreinte Google';
         }
+        if ($product->isHiddenFromStore()) {
+            $excl[] = 'mobilier extérieur retiré';
+        }
         $first = $paths->first();
         if ($first && ! is_file(public_path($first))) {
             $excl[] = 'fichier image introuvable';

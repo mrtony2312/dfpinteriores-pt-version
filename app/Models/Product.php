@@ -3,12 +3,14 @@
 namespace App\Models;
 
 use Database\Factories\ProductFactory;
+use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Collection;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\BelongsToMany;
 use Illuminate\Database\Eloquent\Relations\HasMany;
+use Illuminate\Support\Facades\Schema;
 
 class Product extends Model
 {
@@ -82,6 +84,73 @@ class Product extends Model
     }
 
     /**
+     * Fragments de nom pour les pièces d'extérieur classées ailleurs
+     * (set de jardim, cadeira de exterior, baloiço sans catégorie).
+     *
+     * @return list<string>
+     */
+    public static function hiddenNameFragments(): array
+    {
+        return ['exterior', 'espregui', 'baloi', 'de jardim', 'set jardim', 'conjunto jardim'];
+    }
+
+    public function isHiddenFromStore(): bool
+    {
+        if (in_array((string) $this->category_slug, Category::HIDDEN_SLUGS, true)) {
+            return true;
+        }
+
+        if ($this->category_id && in_array((int) $this->category_id, Category::hiddenIds(), true)) {
+            return true;
+        }
+
+        $linked = $this->relationLoaded('categories')
+            ? $this->categories->contains(fn (Category $category): bool => $category->isHiddenFromStore())
+            : $this->categories()->whereIn('slug', Category::HIDDEN_SLUGS)->exists();
+
+        if ($linked) {
+            return true;
+        }
+
+        $name = mb_strtolower((string) $this->name);
+        foreach (self::hiddenNameFragments() as $fragment) {
+            if (str_contains($name, $fragment)) {
+                return true;
+            }
+        }
+
+        return false;
+    }
+
+    /**
+     * @param  Builder<Product>  $query
+     * @return Builder<Product>
+     */
+    public function scopeVisibleOnStore(Builder $query): Builder
+    {
+        $ids = Category::hiddenIds();
+        if ($ids !== []) {
+            $query->where(function (Builder $products) use ($ids): void {
+                $products->whereNull('category_id')->orWhereNotIn('category_id', $ids);
+            });
+        }
+
+        $query->where(function (Builder $products): void {
+            $products->whereNull('category_slug')->orWhereNotIn('category_slug', Category::HIDDEN_SLUGS);
+        });
+
+        if (Schema::hasTable('category_product')) {
+            $query->whereDoesntHave('categories', fn (Builder $categories) => $categories->whereIn('categories.slug', Category::HIDDEN_SLUGS));
+        }
+
+        foreach (self::hiddenNameFragments() as $fragment) {
+            $query->whereRaw('lower(name) not like ?', ['%'.$fragment.'%']);
+        }
+
+        return $query;
+    }
+
+    /**
      * Produits des mêmes catégories, hors articles déjà affichés ou commandés.
      *
      * @param  iterable<int, Product>  $sources
@@ -111,6 +180,7 @@ class Product extends Model
 
         return static::query()
             ->with('images')
+            ->visibleOnStore()
             ->where(function ($query) use ($categoryIds): void {
                 $query->whereIn('category_id', $categoryIds)
                     ->orWhereHas('categories', fn ($categories) => $categories->whereIn('categories.id', $categoryIds));

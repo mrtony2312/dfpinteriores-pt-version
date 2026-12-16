@@ -34,6 +34,7 @@ class StoreController extends Controller
     {
         $catalog = fn () => Product::query()
             ->with('images')
+            ->visibleOnStore()
             ->whereHas('images')
             ->where('price', '>', 0);
 
@@ -72,7 +73,6 @@ class StoreController extends Controller
             ['slug' => 'sofas', 'label' => 'Sofás'],
             ['slug' => 'mobiliario', 'label' => 'Mobiliário'],
             ['slug' => 'decoracao', 'label' => 'Decoração'],
-            ['slug' => 'mobiliario-de-exterior', 'label' => 'Exterior'],
             ['slug' => 'descanso', 'label' => 'Descanso'],
             ['slug' => 'chaise-longue', 'label' => 'Chaise longue'],
         ];
@@ -135,6 +135,7 @@ class StoreController extends Controller
         $ids = $category->children()->pluck('id')->push($category->id);
         $query = Product::query()
             ->with('images')
+            ->visibleOnStore()
             ->whereHas('images')
             ->where('in_stock', true)
             ->where('price', '>', 0)
@@ -303,7 +304,7 @@ class StoreController extends Controller
     private function listingQuery(string $key)
     {
         $r = request();
-        $q = $this->baseListingQuery($key);
+        $q = $this->baseListingQuery($key)->visibleOnStore();
 
         // le JS officiel envoie des valeurs jointes par virgule (data-group), notre
         // fetch peut envoyer des tableaux : on accepte les deux.
@@ -466,6 +467,10 @@ class StoreController extends Controller
     {
 
         if ($category = Category::where('slug', $slug)->first()) {
+            if ($category->isHiddenFromStore()) {
+                abort(404);
+            }
+
             if (in_array((int) $category->id, Category::idsWithProducts(), true)) {
                 if ($json = $this->listingJson($slug)) {
                     return $json;
@@ -475,6 +480,9 @@ class StoreController extends Controller
             }
         }
         if ($product = Product::where('slug', $slug)->first()) {
+            if ($product->isHiddenFromStore()) {
+                abort(404);
+            }
 
             return $this->renderProduct($product);
         }
@@ -484,7 +492,7 @@ class StoreController extends Controller
         // recherche plutôt qu'une 404 sèche.
         if (preg_match('/^(.*)-\d+$/', $slug, $m)) {
             $name = str_replace('-', ' ', $m[1]);
-            if ($p = Product::where('slug', 'like', $m[1].'-%')->first()) {
+            if ($p = Product::query()->visibleOnStore()->where('slug', 'like', $m[1].'-%')->first()) {
                 return redirect('/'.$p->slug, 301);
             }
 
@@ -531,7 +539,11 @@ class StoreController extends Controller
             ->all();
 
         $prods = Product::query()->with('images')
-            ->where('name', 'like', "%{$q}%")->orWhere('sku', 'like', "%{$q}%")->orWhere('brand', 'like', "%{$q}%")
+            ->visibleOnStore()
+            ->where(fn ($products) => $products
+                ->where('name', 'like', "%{$q}%")
+                ->orWhere('sku', 'like', "%{$q}%")
+                ->orWhere('brand', 'like', "%{$q}%"))
             ->orderByRaw('COALESCE(views_20d, 0) DESC')->limit(8)->get()
             ->map(fn (Product $p) => [
                 'name' => $p->name,
