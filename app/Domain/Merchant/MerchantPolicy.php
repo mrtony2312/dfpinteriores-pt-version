@@ -139,7 +139,6 @@ final class MerchantPolicy
             'shippingDestination' => [
                 '@type' => 'DefinedRegion',
                 'addressCountry' => self::targetCountry(),
-                'addressRegion' => 'Portugal continental',
             ],
             'deliveryTime' => [
                 '@type' => 'ShippingDeliveryTime',
