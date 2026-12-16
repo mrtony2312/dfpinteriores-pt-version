@@ -27,7 +27,7 @@ class FeedBuild extends Command
     {
         $startedAt = microtime(true);
         $min = (float) config('feed.min_price', 100);
-        $target = (int) ($this->option('limit') ?: config('feed.target_items', 980));
+        $target = (int) ($this->option('limit') ?: config('feed.target_items', 900));
         $safetyFloor = (int) config('feed.min_items_safety', 500);
 
         $this->info('Base URL : '.config('feed.base_url'));
